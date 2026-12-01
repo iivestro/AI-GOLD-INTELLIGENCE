@@ -1,6 +1,6 @@
 {
   "schema_version": "7.0",
-  "generated_at": "2026-11-30T18:13:44.157178+00:00",
+  "generated_at": "2026-12-01T13:59:34.061037+00:00",
   "timezone": "UTC",
   "data_status": "periodic_public_data_not_live",
   "quality": {
@@ -10,29 +10,225 @@
   },
   "news": [
     {
+      "title": "Gold ETF outflows test long-term investors' resolve - AMWatch",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wajR5RjA5aTZMQlRfVVktd0IzanB0cklQVUFPZkpvd1hKRnR3REt1c1JMRWpXZEJFenFrd210czQwWjVCUWxVcEdSVEdHMjlDZDVtVnJCX2M1dXBrb2Y4VkwyR01fenQwN2MxSFB3VQ?oc=5",
+      "source": "AMWatch",
+      "published": "Tue, 01 Dec 2026 13:38:00 GMT",
+      "description": "Gold ETF outflows test long-term investors' resolve AMWatch",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
+      "source": "FXEmpire",
+      "published": "Tue, 01 Dec 2026 13:33:33 GMT",
+      "description": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold FXEmpire",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Prediction December 2026: What the Experts Expect - MoneyMagpie",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFh6SExkQmJiRkJ5Z2E3YXp2VDFaTTJVaTh5UF9jdUYtMlhvUlNwZ1l0LWMxZ0toaHdtWlE4NV8wRkZYVnRBZUhkeFQ5aWM1cmFuSFR5c0VsbUFLNnU0RzdtRGF3dlVFS1JlbjM0NVJ5TVdaUWQ2SkFuQ3E5OUJYTXhWYkVnTHJnSHU0?oc=5",
+      "source": "MoneyMagpie",
+      "published": "Tue, 01 Dec 2026 13:22:16 GMT",
+      "description": "Gold Price Prediction December 2026: What the Experts Expect MoneyMagpie",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+      "source": "Bank of England",
+      "published": "Tue, 01 Dec 2026 13:17:16 Z",
+      "description": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
+      "category": "general"
+    },
+    {
+      "title": "Gold price forecast: Break above $3,700 could open path to $3,780 - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUpxYUptc2hybF9CUXU0YmpGV3M0Rk9RUWVBLUp1QUdFQi0xZkRLeXNoSjJDd3M4QUFWTktQRE1Jbzl6cWItc2t6Vnl3ZXNxdXZuT01CTnhnNmpmM3poZnFOZUw2VF9KSmxCZWtPNzJmejNoaW40R3lDWkVTR1MwME5qdWlsMmxaaFZwVGlob2NnOHBYYXZV?oc=5",
+      "source": "Traders Union",
+      "published": "Tue, 01 Dec 2026 12:20:30 GMT",
+      "description": "Gold price forecast: Break above $3,700 could open path to $3,780 Traders Union",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Emerging markets face mounting fiscal and operational strains from gold price surge - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFFSRC1GSTQtQmdNbFh4eE01WHNUNFA3R3dQd0JKMGVsNkt3LTJoQWhpLURZX1dOUWtyMDdjSGtfLUZxSS12ZUhFUGZTczdaaXJrbDZEZHNrbnZkb3R2YU1Nc0NGc3Y5bmFleVN4OV9WSWJ5MUtENmV2aUVnSXVRVmwzYlhzbWljU1FhMmdTVHNOWmpUSmc?oc=5",
+      "source": "Traders Union",
+      "published": "Tue, 01 Dec 2026 12:19:41 GMT",
+      "description": "Emerging markets face mounting fiscal and operational strains from gold price surge Traders Union",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVXBrYmR0ZFJLbzhwd2UtR3BoMXFmRHQ0cklvSjV1SUhwY1RsZ3VkaE1fT3RkYXB4NG1GS3JpM3dwRGROVmY4ZDNDTEI0cUFaMUFDblQ4dXFWQVVfb2wzaC1takJlOTBmbUhKUGp1Z281Q3VFejNGaGhuakhfUWdrQmxYOHVqTlJJNkhxYkZ2OW1neDMwUlhTYnNXMDlHZWtXSHpZWmFWNGc2Y2k3MFVpc21mWTg4Nlp3eUdKRWxrYThwMzJZalhOLWZmVU1wMTl2Y3JWNFJtVzNVRkFZOFIwQ3BwWmVqNUpUS3NDVjRPd0tmNV9VdlF3RWhQYm5pTnpZQm16OVRwYzNnVmRNQkHSAZMCQVVfeXFMT1QxZktyVm1NTl85M1lHTWpXMDZhRFBVU01wTTBEUmVkLWJZaldyX0hGSTZQdnM1dHFKSDdCbnZPOHFmYXFHRDNTS29iU0EySWJiWWd4SlYyeklSY3dCRzBuYnZZT2M2UTVFWHhDbmtiNF9sRUEwbXljMmpZa09Ba1dlM1VqMXBQUmlmeURmb2ZXUGxfdzM1ZDl3aElYbVN1VjVkZEJ4UFJXajVOSlZ0aDBmelNqcXMzNHZMWm0yQjJWbW9pYVJMU2VveUE5Zl9LX2xkQVZGdHpPeGdPQXJmWXdTYmhmSEJPS2Z2Z3dEWVhLdEhWenJ1XzUyb29IYThJZjNYRDlEM1Z1elV6WjJMZUhTeFk?oc=5",
+      "source": "Livemint",
+      "published": "Tue, 01 Dec 2026 11:41:34 GMT",
+      "description": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound Livemint",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Mako Mining Stock Faces Downside Pressure Amid Gold Market Volatility and Operational Uncertainty - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmtqc1d2cEc2VGFZOU0xOE54STc3LUF4b3RiZllEU1ZpcXlkendqUnU3WlRfbVRTYzRwUUo5TDZMZDlDMUlvTmRIVUxLN1lXbm0zM2lOWDBZek9zQi1RVThYRklYNFV3TU5nLTVQNjNwOHJEQkxtTERuXzJPMXhaWGZuZFlmc19qYzAtbHdFUU5OOHRKN0VBd01LcUtLRC1ZMzRURlVVNWxqYVRxLUFHU1FrNVFsZkVQOS11cHVaOHk1LUp5UTlr?oc=5",
+      "source": "kalkine.ca",
+      "published": "Tue, 01 Dec 2026 11:41:00 GMT",
+      "description": "Mako Mining Stock Faces Downside Pressure Amid Gold Market Volatility and Operational Uncertainty kalkine.ca",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "UBS cuts gold price forecasts to reflect \"a disappointing year\" - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2NoN25pbHNuSEdCX1d1ZDJrdVhlb1NJQ2g4QVBlQlZWSHFvMGF2cFp0YWx1UGF1TjJWM0FDMGxlTVRTRlIwdVdxSkJrWU9FQkdNdHNiZHZIUUlIeWRSaVd6NzJEeVNHN0lpMlNqVzZuUDgwMWVnZTFBVEw1aG5xXzVmRHBfSlhJWGFkNWRRNllKdGNpQnpMN3JtQU5ybGlndjhvTHNzNUczSWlxb1hQZUFnTmRwYThn?oc=5",
+      "source": "Investing.com",
+      "published": "Tue, 01 Dec 2026 11:27:54 GMT",
+      "description": "UBS cuts gold price forecasts to reflect \"a disappointing year\" Investing.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Today on December 01, 2026 - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHFNT0NqX3IzLVV1ZUZXdG1RYU9QVHU0ZDhfT282MWxkaUFSVGp6em45Q3NqT1ZGdllvbkV1dUhxTml0aS1xYnAzeENYUXpmY3NGdFdlZ1VRbzBnNkoxOUdqTUdDY0lwN3dTSTJnaURHY25ja1QydjB6bzhjRDcycG1RaFJhc1ZsaWJpVDhLNHpBeWJBcnJ5MWJNUC1fOHI4YzRz?oc=5",
+      "source": "USA Today",
+      "published": "Tue, 01 Dec 2026 11:11:12 GMT",
+      "description": "Gold Price Today on December 01, 2026 USA Today",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
+      "source": "Beinsure",
+      "published": "Tue, 01 Dec 2026 09:55:50 GMT",
+      "description": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery Beinsure",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price consolidates while buyers defend support and momentum remains mixed - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa05uYkxUaExrcDR4VTh4V1pjcEFLcmdqbTFQTTNsbHdodmtpMC1McHRGbjItWGxxMUY0My12RUtxWHdVdHV6dzF4Q3lYc0Z0TFBSV3ZlWFB2Y2lzZHJpNEdzZzY1WjR2ZVhmQzI2b21reXRXNGROZktfNm0wU1JhbkIzZlpsTm55Z05LWTVNOUdrRDg?oc=5",
+      "source": "Traders Union",
+      "published": "Tue, 01 Dec 2026 09:07:29 GMT",
+      "description": "Gold price consolidates while buyers defend support and momentum remains mixed Traders Union",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "source": "European Central Bank",
+      "published": "Tue, 01 Dec 2026 09:00:00 +0100",
+      "description": "",
+      "category": "general"
+    },
+    {
+      "title": "Gold price drops by Tk 1,575 a bhari in Bangladesh - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlhtbzFHYWJyU0g0OGlYS2Fic0txc19WaDNsMGhiVTJrWEplNFhoLVJ6T3d5MF9wRzVRemtBMHhnQk1qb2JTZm5Ga3poZ245SE5yREx3bUZhTDNOblUtcThCdl9JWmdQNVNmNWhDcGdJYzRkWjhNT1JXR0xOTlJFcnczRmRMSnRSeVIyX3praHFXQ2lkRmdiRWMwTlA5MktMTngzV2hVYVR2Zw?oc=5",
+      "source": "New Age BD",
+      "published": "Tue, 01 Dec 2026 06:44:00 GMT",
+      "description": "Gold price drops by Tk 1,575 a bhari in Bangladesh New Age BD",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXo0Q3VGd090cUVQeVRwaWpaU3BvcEdIOXdOTS1MaHYyZWRsUUo0cVFlZUxkb04xLTNpUzQ2VmdjM2JJcll1Zk1hVDZYMk1SMnVnbFktdDE5QlVqelBGTWdkQkR6NTk5YXVrellPalo1ZTYwZlhrd3MwUGZFUGlwZkRtM2FyQVdab1NmMEZ2TldOeHJBWUJtTnFhcDB1dncwUWpSU2FVdzUwWUlRNmdkVHN5SVl2Q18tVWI0UU1SRTBtZkVfMVlfZjhyZGg5em1HUlUtTDZB0gHbAUFVX3lxTE5Fajl1cGRqWFNWbVB1dWtjSEZuelV3SU41LU1tdUNJeDRjeHpfcGRlRVF5aWZCOU9qMEFSYWpfQ1ZYY2k0X1VtY3VjSGVLcW9OVWxPWER2dHZyRWxQWlVmXzJGb0NESUY4Nndnc015eTRvQkl5SWtKcTluNVhSNGk4S3JLai1XUzlHZnZxRWVTWHQ1Ukh1UGxaSmRzeGZjYU41b2VFejRuMHF4V19OWXoxcGJkOWhNRlZVTE00cHBtdDZ6MUlBLV9rd2RxTlM2WlVoXzFINUoyejhtcw?oc=5",
+      "source": "Business Standard",
+      "published": "Tue, 01 Dec 2026 05:49:16 GMT",
+      "description": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed Business Standard",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "Gold price rises by Tk 6,823 a bhari in 4 straight hikes - New Age BD",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFDMnQ3SHlKQ0Qwak9vbDJ1VHZ2QWNLYWJuTXplTjFLaTR0R1NmT1lBMm9ac3FZeWF5dkh1aXlHaTUtNXpfejNaT3I5dW9kdE4ycVR3dm5QVW03MUptTGs0R29GeHg0ZHJJaXRnanBhXzhrVlpQNVY2aUoycFFZSkx4YjcyVXF1MndHVUIwRUVpQnRSMXRDa1pSWWlwR0ZVb1E?oc=5",
       "source": "New Age BD",
-      "published": "Mon, 30 Nov 2026 17:50:55 GMT",
+      "published": "Tue, 01 Dec 2026 05:38:49 GMT",
       "description": "Gold price rises by Tk 6,823 a bhari in 4 straight hikes New Age BD",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Price Today: Gold Falls 1.69% on November 30, 2026 - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUZYb0syYTJ0SS1Pd2xJeUdqWmlnOVU4SXg2QTVRN0Q4U084Zm0yb0xJOUhnUnhJR0JHZm1VdW1SZlF2UlR4OWVaOV9ocWtNMDFHVVZmZ3hXQ3BielgwLUxKVUhDX3B6T202aVJTVkV2dDhSYXZxWEVQUGx5Z2dsT0wxSEFFbHp4MVR3YUFVQzlRWU93NFRXWW1mdV9yM01XT2dF?oc=5",
-      "source": "USA Today",
-      "published": "Mon, 30 Nov 2026 17:09:00 GMT",
-      "description": "Gold Price Today: Gold Falls 1.69% on November 30, 2026 USA Today",
+      "title": "UK to discuss return of Venezuela's gold reserves - Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3dlcEJDS1JnV2RZZ2EyQ3pZSE80Rk1mODg0VzdCUzFsMkpJLXozMmRscVJsOGQ2RzJta0twZ2lzY2lJV0hsSDFxTkdRcnYxU2hUNGdTbXQ0RlpIamVoVDlDQ0dSVHg4UlRaLTlSX0FXcHlPeVBoNnRDZG1yVV9pQkdCc3g4d3M?oc=5",
+      "source": "Apa.az",
+      "published": "Tue, 01 Dec 2026 04:53:00 GMT",
+      "description": "UK to discuss return of Venezuela's gold reserves Apa.az",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 1, 2026 - Mitrade",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGYwUzdyNnZXTGk1SGVkSWxac0pjS2k5WlRiRFcxcG1NY0pYbFhza2JuZ19DcGxvcHF2dm9KRXhHM01iZkdwYmM4SWNVNVBJWFJ2RENtMlVJS3EydEV2bENraDcydTRXd2xnSGNjaUVPSEJybEU3SEJ2bzE5TjdjQnpXdHVjNUs5RFRILW16MnpQWE13NjhlczB3?oc=5",
+      "source": "Mitrade",
+      "published": "Tue, 01 Dec 2026 03:44:19 GMT",
+      "description": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 1, 2026 Mitrade",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
-      "source": "FXEmpire",
-      "published": "Mon, 30 Nov 2026 14:44:42 GMT",
-      "description": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise FXEmpire",
+      "title": "Gold Price Forecast: XAU/USD retreats further from one-week highs ahead of key US data - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc3RNTlFKbThvQkJiUEhWczVMc29wUXhIaFZqU1VhbkZ5Mm1HSm14OEFYVXlVVlhYVXE2YmMtSm5IVXV0QzFGOU1aRVpzWlpnMjFaUU5YclBjZWh0aTNXUjBQWUFpbVpNbGVWTE9NbVgtMm85SEJMV0FlaW41TVVyYkN0YkE2VktYRl9QbjZxa1RDa0dFWkltOEtidGxhMzd5VHNzazZ1bVRSTjVhdnVmdjZIbW9HSVR2SmJ4aXV3RGNQS0docWg5RFhiLXc?oc=5",
+      "source": "FXStreet",
+      "published": "Tue, 01 Dec 2026 02:36:26 GMT",
+      "description": "Gold Price Forecast: XAU/USD retreats further from one-week highs ahead of key US data FXStreet",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IX0d4TkVheUpQcFBFSWFzaHViSmFtMWlLeDNueE44bGhoZFVJMmNJQktsQms3a0k3c3FhWkZmZEh5R3kxOERVM3dmNF9wMUR6RXVRZ24yTXEwckVDQktkR2pzdGQxcVdPZDIyb2pwekNpdlRhaFE?oc=5",
+      "source": "BigGo Finance",
+      "published": "Tue, 01 Dec 2026 02:05:00 GMT",
+      "description": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh BigGo Finance",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Physical Gold or Gold Miners? 2 Ways to Play Bullion - ETF Database",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVBrYVgxdHd2aHFqdmJXVUhhTTBVaUJsYk9KTWtubFphOHdyZkxXRWlZd3ZRRVgxR0NoYUJQWkN5aXRjM1NRU2dCX0thZ3M1RkVXM1Q0dDAtb3N2X0JlZkVyR2tuaVVUNWNVejhMVXFDb3JDUXlhUklhQ3RFNkNqTXAxZnBLd2ZvbHlTbUpJWFJKdUR5U1J1NA?oc=5",
+      "source": "ETF Database",
+      "published": "Mon, 30 Nov 2026 23:14:49 GMT",
+      "description": "Physical Gold or Gold Miners? 2 Ways to Play Bullion ETF Database",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qMDZLckFLejV3TTF3N1ViU0pkY2RuaEFzcUJFdVFLZkh5UzVvNUlSUU5EbVJFT2V4SS1VX1Z2cWpwWUViSVlYS29lUUtJRTRrTHRtRmNXTnU?oc=5",
+      "source": "Cryptonews.net",
+      "published": "Mon, 30 Nov 2026 22:58:21 GMT",
+      "description": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? Cryptonews.net",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold futures finish third straight down month, but bulls still see long-term favorable factors - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHZIMy10LXRLWEJDRTJsQm5nVW4yS2N5b2RxbWhoV3E5Q1lhcjhwc1E3dzNyQzlwak13WUhQX25jRVZ3VDBnVEw3UUh6ZHNpaHBNcnFxck9BMUY1TDV3RGd3bUVOODZjZTdsZmJRSEJhd2VsOU1UNjd5UmFDU3o0RGVsVTctSHVkU3VsSFRTQ2hVaXNNMklyQ21CZTFWNWw1Wnh0ZGFsejhrN3NxdmtnbEVoVlFyeGxZb2JfNXZ5eVR2WlpMYVlaaDNCYw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 30 Nov 2026 22:30:04 GMT",
+      "description": "Gold futures finish third straight down month, but bulls still see long-term favorable factors Seeking Alpha",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Weekly forex forecast: EUR/USD, XAU/USD, GBP/USD, USD/JPY, Bitcoin & more [Video] - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkZ3ZVBQZXlVc2ExcUpEeEpZUWt2M2ZNTlNRTTAxaHZrMF9RNVBOQVBXcTlfOFV6ZnhQRVo0OWQzalZZbmdEUDJ6cnAwMGJmQm8xN1BldHAxelJFMmRJYWdUSDhNYUJTOVc4dUZzTG9SZXR0Q2xXWVJtc25BcXBlQVFzdExzaHBHbDQ4WWdGb1lrQU03aVVhbnpKd2dOY2w5NjFrR3VzaXF3WmdKclJjUFFwby1CYW9mS2VZ?oc=5",
+      "source": "FXStreet",
+      "published": "Mon, 30 Nov 2026 19:50:54 GMT",
+      "description": "Weekly forex forecast: EUR/USD, XAU/USD, GBP/USD, USD/JPY, Bitcoin & more [Video] FXStreet",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - CoinGape",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZTbTAzVm1WdGJ6V3dEZ3VIamdRb2F3d2d3eHFnZ0h5cWNqVzZKdktJQmc3SG9PaUVvTVpOTG16cVRpNllhNXJNWHZieFRrbmlHSHFCSGVFajdQNC01S1ZKYl8wRVdHcnFUZ3RoLXJNZjRTVWZraEdGaGdVMDFtNWZncm5lUTZaVE1Qb05nSnlUdXNTdXJKbUZZMlVpQQ?oc=5",
+      "source": "CoinGape",
+      "published": "Mon, 30 Nov 2026 18:42:03 GMT",
+      "description": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? CoinGape",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -45,19 +241,10 @@
       "category": "general"
     },
     {
-      "title": "Spot gold prices fall 1% to $3,616.70 per ounce - MTV Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXYTdnbmgwaGFZakV6d2VKa0xka0hkVWFhdnNTTnMxeUFvdWlnbTRMMlhoSjF6NlI1SjF1OTV2dVpJTnRlSlpfcXY1bld0VUU?oc=5",
-      "source": "MTV Lebanon",
-      "published": "Mon, 30 Nov 2026 14:18:00 GMT",
-      "description": "Spot gold prices fall 1% to $3,616.70 per ounce MTV Lebanon",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends - BullionVault",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk1KYy1nbHVKOEpjSEctWktmelBpV0dhLWpfSlNQZjVPQ29nZm9FajJJNWthRnI3WGpIR01tRURRNkJKVGNqSTRTVmEyd0x4c1JZTHl6M2ItVnkyWTltLVM1XzR4cEwxMmhyM0Uxd1F3OUlabHlpekIwSVVxeGh1bk1CMVRQQ1dk?oc=5",
       "source": "BullionVault",
-      "published": "Mon, 30 Nov 2026 14:15:00 GMT",
+      "published": "Mon, 30 Nov 2026 14:16:56 GMT",
       "description": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends BullionVault",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
@@ -72,15 +259,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold falls Rs 800 to Rs 1.29 lakh per 10 gram as stronger rupee drags bullion - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlk0VkdYTElfYUloTmEyRnJXblNTU1JibEIzVGdFdWVIUTY4TmItRW5BTWtNUWVvNFA1VGJFWXJkNHRvV0dydFRQdkE1cS1SMDY0YlpRQmZlSFFvbEd0ZWJzcjFVaHpYREIwT2tMT2hQMFhTX3NzQjJYcmtOejJaU3ZfRWp6dVBrRFNQVGdRU2FoNWsydFE1OWx6NDQ0cXRYX2gwOXdTaXlzOS11REJOVm45NlY4UnBmbjRQQU5sYw?oc=5",
-      "source": "Deccan Herald",
-      "published": "Mon, 30 Nov 2026 13:33:47 GMT",
-      "description": "Gold falls Rs 800 to Rs 1.29 lakh per 10 gram as stronger rupee drags bullion Deccan Herald",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Weekly Markets Monitor: Dollar done…for now? - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFQ3WldwWXRWZmpZTEJ2WU5mWkxQUC1wNVF1ckk2akN2d0xiV3FGS19xYkFJWC1LSWJ3MnBSMUlqME4yNEJYVzhKR0l4d05jQXJLeE9zdUlGVU1yZU5xQXM1YmxzQXh0WTQ5RlJNdmZERDQwRlBvRU9sTUFHTnBzaFRyOGlDVGJ3RmdPRDJmeFR4NWM?oc=5",
       "source": "World Gold Council",
@@ -90,38 +268,11 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-      "source": "Kotak Neo",
-      "published": "Mon, 30 Nov 2026 13:14:38 GMT",
-      "description": "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices Kotak Neo",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold forecast: XAU/USD remains in bearish trend despite bounce - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWw2NFZfSWdWRm5Sb3kyQTB6cnB4MFFoWlozX21hU2tiZ0pNVktabTJZOG5NclFscGxvMDhXM2VFRmRjdHc5UjBrbTZPUWs2TnNPY3ZTSHZodjExcjFiY2E2OUNOZGJxaFZEUGpZZUxJQ3JFVEhmX3BrODhqRXZDazhaMS1lVVl0TWJhVzJUZ2JjOFRWVDZ3WGJyLW1XZnZvQkp5QktpVWHSAbQBQVVfeXFMUHBuYi1Wa1J0M1VvNGxaZkg3SFJlWFFWTm5aTks1aFg1MzA4UWVUOHVSUkhDRDNaMXdfQ3MtQnQ5N2lOWkZnTUtvT3RuMEFEd3hYOWczVFVYVlR5T3RNVFAzZG5fSWUxS3dQNjBCRFRtYTgtRU1uemtMQzBMRkRuLVpRakFXMWRPQmxLVUFWbTZET3h3b1JFdzVnSW9renJZaUNCSUVSVmtiNTJYcjJhWXRMM2VH?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkh0UDhGbTVUVERMSmE0ZkI2am1Vb3hTVU9ueF9vdmV5bHQxdWdLa0llQUpULTZ5dWREZk5nMVQ4SHlOZExUbFlJQXlvZFpTUFhxeXdDSlR2cXQ2U3NyWHVmeFQ2LVlkcm85QngxM0RMbVJZRE1BSWxVVEhIRVVtaGpUMDZRZnpmSWU2enRTQVhPc2xzOGI4QnE2R0x6dDRQalJQZEZkakk1WnJN0gG4AUFVX3lxTE02bkNGM28xUWJxQU9jLXVlbXhCZE1PZ1FnbEtoekc5X2ZvRDBNNS13cEFMY1h2dXd6bklTMEZGcEtGU3BoeWRDeFpfMEVnX0EybkVvUjg1djlCS0dtVmo5UW1SeWZzUHotd3ZkTlZBTUtRTWhnZHlSY0x2ZjhzanEtVE1DMTdzYVM1R3RoWFJ5QnhreHFWRHVORnlvdzNhZUhfYi1ySW40UjhjQ1Qzbjdsb2tRcFA4T1k?oc=5",
       "source": "FOREX.com",
-      "published": "Mon, 30 Nov 2026 12:20:34 GMT",
+      "published": "Mon, 30 Nov 2026 13:07:47 GMT",
       "description": "Gold forecast: XAU/USD remains in bearish trend despite bounce FOREX.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Futures End Lower On Uncertainty Ahead Of US Economic Data - BernamaBiz",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RWF9aLVZQXzhRU3ljeWN0Zjc0cUgwMThYSHhOYVNaSHJaeXNiSC1xY1QxLU83N2J3VXhkOW9WUzZLZGc5MGJvblpmdFl0bUhJTG5abXJJc0J3dw?oc=5",
-      "source": "BernamaBiz",
-      "published": "Mon, 30 Nov 2026 12:10:35 GMT",
-      "description": "Gold Futures End Lower On Uncertainty Ahead Of US Economic Data BernamaBiz",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold market: Bright outlook, but slow recovery. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakhMUGdmcFlOSFFycjN6UURBNExaN2Q0UGVLeXZpeXF1X1J2Ry1wYjc1VWVkcXFEX0ZYamJjSDhRWU5KZjVic2xaNnlEdzZPU0pVa2U4WE9VRER2S2VURFJmWVNYMHNib0lQM1NHQnJqR0NWZXAzTHRiOXJKblVNcVhyQQ?oc=5",
-      "source": "Vietnam.vn",
-      "published": "Mon, 30 Nov 2026 12:00:44 GMT",
-      "description": "Gold market: Bright outlook, but slow recovery. Vietnam.vn",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -131,24 +282,6 @@
       "source": "Moomoo",
       "published": "Mon, 30 Nov 2026 10:48:40 GMT",
       "description": "Spot gold prices surged significantly today, with the latest gains exceeding 2%. Industry experts suggest that gold prices are poised to enter a recovery phase, necessitating dynamic adjustments to asset allocation. Moomoo",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Tests $3,700: Will the US Dollar Dominate or Can XAU/USD Regain Its Shine? - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0IyT3RMcTEyb0NyRzlaUW93bnlOblZKdFlPbHZkMkxYSVB3ZkZuRHZxWHI0SGctdHBmMTZRX3d5c1RhQWVsOXFMS1N3UVQ1YmZDSmR4STVzMFNVTW1NaW1CeG05WlZBREhDVmJNRF85RFlleVJiM0hnZ09ncmkzYkhFS1lpQnZzVHkxSXRsZkQ1Zld5NV92VUNReXZOdV9wTzJZUEpDVjR5UHh5RElKWGRfVW1qNTNSOThv?oc=5",
-      "source": "Investing.com",
-      "published": "Mon, 30 Nov 2026 10:43:17 GMT",
-      "description": "Gold Tests $3,700: Will the US Dollar Dominate or Can XAU/USD Regain Its Shine? Investing.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold prices dip - VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xQ05SYXRacURlU3VJQUg1ZjZZX1lEbGp1SEE1TkY4YUZLeXdpVVpCVmlQaTVYMEpQemdONlU5QTAxODdmNHhPYjVWZkdFdkxpUXdNNmpUemtBT0MwZW9SVGNscUNjb2pjMkxIN2o5d0pWUTFtMl9yQW1XYy1WTGM?oc=5",
-      "source": "VnExpress International",
-      "published": "Mon, 30 Nov 2026 10:13:47 GMT",
-      "description": "Gold prices dip VnExpress International",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -169,56 +302,20 @@
       "category": "general"
     },
     {
-      "title": "Gold price trades flat as consolidation continues near key levels - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQXR5VWJzTFFrSWtkYkpVT1pSX255ODhBMGxhSVJYempSYmJzNVBVTFRPZnlvdTlXb1ZnM2VqaHU0RE00R0Ixc2RTZmY3V1BEVzlwTzZUQ2h3N2dEMnBIY3BZUVVRT0o5VHlJckVvU3ZVcmx5OU9sOEtoY0gtWllENkNfbjdiYkpjZ2pwN1hnX1pXM2M?oc=5",
-      "source": "Traders Union",
-      "published": "Mon, 30 Nov 2026 09:07:27 GMT",
-      "description": "Gold price trades flat as consolidation continues near key levels Traders Union",
+      "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUxNY3Utc2N0Z1NaSnUzM2Z1czRkSkRiM29KT1RHSHE5WHE2UmZOa1YzUUdTRkhWc1dKUXdGbE5lR21PbUFSX2tQcWJ3QzMxWm15ZUpvSmdKNDhFYk04aU5ZMU42WXd1QnoyZDBmMmVncUtnSzN2VlVyQmktcTJHam5mYU5lZEFIQmZtT1RVTXpOUFpwdWN2SVIyM0NXb0k1YnpBdm13?oc=5",
+      "source": "Mining.com",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "description": "Gold price heads for third monthly drop on higher dollar and rate-hike bets Mining.com",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "XAU/USD – Rebounding off 0.382 support Arc towards the 0.5 Arc at 3,740 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlllckwzV2Q5TjR0RFNnUnowRjhUVXl2SS1jSjFtckxzeVRsVnl0YmFqVlBILWhMWWhYNE93NEhDV3loa05QNWpMSWFCWWxDcENaeG5JWDVsdk1XaTU5elRaTHdqQVdCSGFJX01DYU9qb3VoSjhYV3FBVzV5WlhVUVV2dzBheW02MHVMWjd1WVdUV0lVY2lzVENKZnlldncyQW5SYkRwQUZlWkxPbWZUQTRQUkk?oc=5",
-      "source": "FXStreet",
-      "published": "Mon, 30 Nov 2026 08:24:36 GMT",
-      "description": "XAU/USD – Rebounding off 0.382 support Arc towards the 0.5 Arc at 3,740 FXStreet",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - StoneX",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQi1ZUDktOERjTlZsUmVNNW0yQ0VFM3NIZDVwX09YNFZuUXctS0xFMGxKR2tRMjFQaWhNTTBVeEs1YV95UHc0SGZBS01aSG5pVDJyZHhhNE5RUVJXYjlpVXlLREZENmhFX2dEVWhQdF9fV09adDdHYWlMelN0ZzhjeFdSeXJhckhiSmpUZ05aVC1YRjhsanpkeVY1Q042eVNCXzB4WG1tbUx2TkZjcVpyWXVnbnpiWG5IbGNyN1lBSmwySTN0Y1E?oc=5",
-      "source": "StoneX",
-      "published": "Mon, 30 Nov 2026 08:18:38 GMT",
-      "description": "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms StoneX",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "India Gold price today: FXStreet data show Gold moving higher - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUlaUThNRXhPbDc2WVBYODhlOHdMTG5sdjBNcV9INDN4eGpITXFGbmNvcEhQbVIzZ3pWc1kwUlVJQ2VURVEtVDdxbFQzcHEyZTc1UlZoQzUtQTRESzRjZVc4Mk81TEU2OGZsdkQxejRpdExwa0FpMGhrNmp6ck84bUpfblE4VkFEMXppME1aTEQwRHNVLWJpVEVDaTNabVpZeE1MR2lOZWVCX3kyMTBCRlVhQnBnR2ZaOFliZnhLNFR0TGlFN2c?oc=5",
-      "source": "www.tmgm.com",
-      "published": "Mon, 30 Nov 2026 08:07:32 GMT",
-      "description": "India Gold price today: FXStreet data show Gold moving higher www.tmgm.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Can Endeavour Mining's Shareholder Return Programme Hold Up if the Gold Market Cools? - kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUXpObWxMWmNvZnlJU1ZuX1Q4TDZ0anQ3WDVWQ0tyUTBaeHBrVjZONEtTY213LUFKbUpUUWZaZjQ5c3U1N01seWQzbFFhZGNieUNHME54eTQzeFBwVGg5VjBZRVd5RXZNVUtSa1pOV2xTeURLODRkMl80eFJzNWptSGh5aTFib3ZpSktRVjRmU1luRHBFZUFmVWY1dlZTRDZIYS1rbVRWWmdrdDlUMzVkQ0ptWmF3T25kZ0NIZTd2aHg?oc=5",
-      "source": "kalkine.ca",
-      "published": "Mon, 30 Nov 2026 07:57:00 GMT",
-      "description": "Can Endeavour Mining's Shareholder Return Programme Hold Up if the Gold Market Cools? kalkine.ca",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Price Today: Gold rises to ₹1.27 Lakh, Silver 1.39% - India Infoline",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGN0U0RXMExudzlxNWozRlQ0OFpqdzg3ZTZrRFBncTlPcDQwZ1dhYjZaVG16dmFkYkZfZmVtT0s3NG5DamdnQ1RGUXd1Vl8zc2J1Z1RVek1iQWxrU09RNU5oV2xVTTg3a0lZaHRmeno4bjJEYl90UGllcDdXU0JCSXZMdHBYZVlEYkdhRjhpT1JDR0V4akl3?oc=5",
-      "source": "India Infoline",
-      "published": "Mon, 30 Nov 2026 06:28:22 GMT",
-      "description": "Gold Price Today: Gold rises to ₹1.27 Lakh, Silver 1.39% India Infoline",
+      "title": "Gold futures rise to Rs 1.25 lakh/10 gm on firm spot demand - Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWpqWE84ZkxYMmFfTmtvUGxkaHdsaE9TV0pubFlabFpHVTBFMVN2OVpRQ21xMDdFSThlWUQtZjBKYkVLRWNNZDZkYlFiZVdiNmczQnF0WjJTdk9ZSUxjQ3dXSF9YWmRNOUZuZ1NrTUpoX1BuVzk1ZkVPNTNpMGQzMVVlMXF5YWJ4WExUdGlyOUVuU1E3N2plMdIBnAFBVV95cUxPeEdxdWthLU1vRkNwdWtLOTQ3bFk3ZU5Rd1F3UDdJeWhPd0R3Uk1BRmpZRG4yLXk3THVrMDBXR2Y5TVRMY3YtaFVQSklFMHlxc2R4VmJMNFdQRTRNV180bThZSVhNdTJ0dy1aUU5mV1FsWGprU1dYaEVqcnRxeWR4d1o1NEJFekIwdFYwclh0NmQ2QzM3RWM4Y2Fidl8?oc=5",
+      "source": "Daily Excelsior",
+      "published": "Mon, 30 Nov 2026 06:17:14 GMT",
+      "description": "Gold futures rise to Rs 1.25 lakh/10 gm on firm spot demand Daily Excelsior",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -232,24 +329,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "India Gold price today: FXStreet data shows Gold prices rising - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdVE0Wms4NFk5MWJGNDg0NzlLWGdwcHd1ZmNUcFJsNVRCODdwWnJ0LUJ1LXZLUlpBOWRnWDJ2SmpSZXNZaVhpYzhqNV9YRmhZaXh0TWczZldNdW92Sk9yb0lNTTlrOXB0WFBpNVVSZ1JxV3EtQzJWR1FOeUVoTzdld2lHdFVpVzBTTFlWVDJtNE9zRWt1R0ExSE1rMy1NQXBwM0dTVFZiUkRFWnJvR2lPWlFKQmtsT2FqdzBGZnlrb1Y0VEQyTWlybw?oc=5",
-      "source": "www.tmgm.com",
-      "published": "Mon, 30 Nov 2026 06:12:33 GMT",
-      "description": "India Gold price today: FXStreet data shows Gold prices rising www.tmgm.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold price: Early signs of a reversal after the Black Friday sell-off - Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNmVYdkF6aVlhRHczNmVFM25QdWh2N0ttZUg1VnVqNnhCT2tJWTFSZ21HNlU4UWlHVVhHaEVnQVJvb2FmS3BqVlFpYmdLS2hOYi1kZFFDNlUyQlR6Q1JlWHhra2Uyaks1anI1d00yVWZJSFVuQnRaaFlQcFhMMUZ4RGRoUTItX1VEbzY2UlJrS3J2NG1WclZ3d1lta0JuZXJzNHMwRVBtRmR3Y1RfWnFIZzNlNHEyV2VZLVg3UkdSMTBiZ293ZlhWQWhCT3Q1TmUtRHZCQzQ3YV90Q0E?oc=5",
-      "source": "Shanghai Metals Market",
-      "published": "Mon, 30 Nov 2026 05:40:00 GMT",
-      "description": "Gold price: Early signs of a reversal after the Black Friday sell-off Shanghai Metals Market",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5",
       "source": "Startup Fortune",
@@ -259,29 +338,11 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold price outlook: Gold tests $3,690 resistance after recovery from 15-month low; what should investors watch next? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeEg1WXJJOS1Xc283RzZid0V1TnV4eXZudm1OeGRhYWYycGJ2LXRHTzQzU3dkYWhOVW42SnlINDdZX3JwWHRvVTRMSkVUdjl6ZjlkX3J6cjczQ0ZSTGJOQlFnVm81MFotcUhMYWtJZ0JfbXVUOGhveHNqMzg4eGdncDFyVzAzSWs5b0g3dm9wcWFFSjdmUzlfN1pmWWZDOV9NeC0wOHBfS1lhclJ5Q19ONmFtZVM3eUZ3Sjd0RVZRLWxTVmhwVm1jeTdqcUlJc3EwSXJlOTZFZ3VyZDU3RlFxMGdqT29KUzFwaWJ1UGIzTmpSaVJsTl9nZzBIRE5yZlpIOGRPYnhVOVZqX0Rv0gGSAkFVX3lxTFBDVy1fTkFpeEpjNUozREhETW55d0xyUWVzcjlzbXd0emtwbG5CN1ZETmxnUFBaMEVxcjAzclZEejNwTU1QcFFDb0txenJnZ2NJT3ZwcW5wU0ZTeERiaDNIVUxXd3Z6a2lHNnpOX2RzN3N2MWM2QXBWN3hybmdYdnY3c3EwNlc0U2xQUDV2WUU3aWRUTm1VSDJXN2c4QXM4cTFqLTFDN2gwdThQNGZIdVYxbmNzR01hdmJ5aWlpT1o1dUdMbG9xdWpFVDhmeUpVODFjUllHeWRvVmY3ak9KY1hEMzVaWkRTaWd4NVRPXy1xQnAtc1hoN1Q0Wk40aUtkVllLVWpOWXZTTFdJNlBpdXJjMUE?oc=5",
-      "source": "Livemint",
-      "published": "Mon, 30 Nov 2026 05:19:42 GMT",
-      "description": "Gold price outlook: Gold tests $3,690 resistance after recovery from 15-month low; what should investors watch next? Livemint",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold price in India: Rates on November 30 - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmxnYl9mbnVSRkJESVpnX0RFNExwWXZpX3ZacVl3RTgxY2RFeGZhZXVPVWllWWcydjdPNC1oNDJ5Y0tkRXBHUWZCbWVHeEV0TE1vX29yUjA4amdNQTlGR0tSQ1FBM3dzeVFET1hEZXdtNDZTcGtsRy0zREZUeEpYRDNOLTdINjlBc0tBUlhGTEs4eUZydElOczBCWEg3cE5IZG9uQzdR?oc=5",
       "source": "FXStreet",
       "published": "Mon, 30 Nov 2026 04:35:03 GMT",
       "description": "Gold price in India: Rates on November 30 FXStreet",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "International Gold Price Breaches $3,700 an Ounce Intraday; Lao Feng Xiang, Chow Tai Fook Jewelry Prices Return Above 1,100 Yuan per Gram - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMWVYZWNmUnFRaS1YaEcyN21UdFJNRjRwMnVMalk2dHp4eVlBbmk5OWNqZmxYTHI0bWNoRDRnRFB4Z2FUN0E2cnJiXzI0RkNrVnpxdC05MVVta2M3Ml9YRHgwUlVrWjBlSElSam1SOXRWTmtobVE?oc=5",
-      "source": "BigGo Finance",
-      "published": "Mon, 30 Nov 2026 04:35:00 GMT",
-      "description": "International Gold Price Breaches $3,700 an Ounce Intraday; Lao Feng Xiang, Chow Tai Fook Jewelry Prices Return Above 1,100 Yuan per Gram BigGo Finance",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -322,24 +383,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "China Has Announced the Discovery of Huge Gold Reserves: What Is This Discovery Really? - www.unian.info",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWd3Zmxnb1pjYTlNOTFRMGZvZVRVbVc4SWVqbFJQSnZsczd0bld5TDRFb2ZKU1F2QlJ4M2dqbWtSSUF6anB5YkxjQ0dNYnNBSi1pdkhYcHRRWWl4NVFDTUVtTVdoM1V3SEpTenE2OGh6c01OZ3FMWFcxX0prWW1WbWxrbF8zRlFHRkxrUWYzc2NOOEVoajlITl85SnRBSEVF?oc=5",
-      "source": "www.unian.info",
-      "published": "Sun, 29 Nov 2026 18:35:00 GMT",
-      "description": "China Has Announced the Discovery of Huge Gold Reserves: What Is This Discovery Really? www.unian.info",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5",
-      "source": "The Times of India",
-      "published": "Sun, 29 Nov 2026 17:35:00 GMT",
-      "description": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week The Times of India",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5",
       "source": "Benzinga",
@@ -349,11 +392,20 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks - The New York Times",
+      "title": "Gold Price Today: Spot Gold Hits $3,672 - Markets.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOW5KNnJUM1JMejI2dHV6Si00VkFRalIwbVFZa3lXUXVKUkw5WUs0ZWJub1BMdENTZGVmZDdpdWIwQ2oyZWZ0ME5rQUwyMEZseXpWVFQtejFEa2FjMTZENEtSWm9XUkt6MlJEdkkzQQ?oc=5",
+      "source": "Markets.com",
+      "published": "Sun, 29 Nov 2026 16:03:00 GMT",
+      "description": "Gold Price Today: Spot Gold Hits $3,672 Markets.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Boom Is Fueling Deadly Disease Outbreaks - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5",
       "source": "The New York Times",
       "published": "Sun, 29 Nov 2026 10:00:49 GMT",
-      "description": "Record Gold Prices Are Fueling Deadly Disease Outbreaks The New York Times",
+      "description": "Gold Price Boom Is Fueling Deadly Disease Outbreaks The New York Times",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -376,6 +428,15 @@
       "classification": "Direct Gold Market News"
     },
     {
+      "title": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxON3ZBUU5CZEw5c2hucmRObmZkay1qcVBWVnhrNGpudW9uMm5xZHpHWHc0OHUtcWt2d2swWV9hbjNzWGJaWEtfWTFmN1NtYnNocV9pQ2ZlMUZiZEkyTE45Z3JCbWZaY0JSanVfbmg4NWVsVVBUdmVFRUlSbDR2OGQ1eGlzcHJvZ0JwdWRqYUIzQkRHU0lYR01VM3ZMQ2VwY1lUVEJTck8xVWR1OV9ib3lva0FjRUVPYm5tdHd0ZmhzVDV2bUQxb0hOT0hGWXlBWU4tQmM0WWxxX3ZkLXd2cnZDSFpPeFlxcC1FYnNPYXZMY2hOY2dRaW16T1RIaXNmNGF5SDJkbGpXaTBycnZFS2EyY0h30gGXAkFVX3lxTE1DalZCWkhacnIxMWhGQkFYSUJNc2JreHZSZVk3VkpIS3dDbDVjLU9sMmtKVjB3b2FNQTZTZ3dWc3l1cWdiZWN6MW9jTkF3OVhoZnprZ2pBdVYtQUt0YzhkMTVPbkVRVVQ1ZzBTS2FEUnIwWXRTNzJMMkUxTXJDS25Tb0x1THpUbkNwY05McWdMY0tHTUtPc0VJcnFBcEl5Z2d2aDRwcjk4ZE8wZ0hLT3BJWU5nYTZsSEZiZURDWEhuWEhhTWRsVGw5SGFmMGx0eFp2Z1BWeUppSHZCU1BjR0RDZFJjLWxHVjRDOUNqcm5tTmRGQkQ4MGRQclVLZE5yRERYRTZDVVN2ZEVaN3Q3Q3NqQ2hWX1lpbw?oc=5",
+      "source": "Livemint",
+      "published": "Sat, 28 Nov 2026 09:02:25 GMT",
+      "description": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes Livemint",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
       "title": "Boris Vujčić: Interview with Kurier",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
       "source": "European Central Bank",
@@ -393,22 +454,13 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Targets $3,900 Resistance - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHE5dEtNU25OMlpDMEpDMVVHMHZoVXVvU2UtWnZjMHoxSURZYW1GSGFxOWhSeHQzY2VNdzQ4ZGVpNng1bldFdjdZcS1VajVnUFdaaTFicGFqbHg3eUwyeDZFbnlfMC10QjRhSzBoRHZDNG1hMVNzeURCYVZfUktCNUdSd3ppakVlLWEtZm8yQUtwOHNwcTdHVWVUb2dXZnBGWlVnY1R5SEpEQkRydkI2bmFtb3M0RDhVdWwxR01R?oc=5",
-      "source": "FXEmpire",
-      "published": "Sat, 28 Nov 2026 06:01:00 GMT",
-      "description": "Gold (XAU/USD) Price Forecast: Bullish Reversal Targets $3,900 Resistance FXEmpire",
+      "title": "Silver jumps 5% and gold gains 2.4% as metals rebound from 15-month low - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3VFY3lXRXFyTmQ1My1Tem1SUEtYdjZnaW8tM015STZhMWZHNkYwU2pyMTNkMGdLNWNBdDdkUUVCMTY3SmpFUS1KX1ZwNjlUQjJIX1R1NnZkOWpPUDU0d29KQ1c1WGJQZnk3cU9PVTlWVEhnZE5Na1RlT3FManBTcllkT255QVdZNUo2d2lxSF95Nlk?oc=5",
+      "source": "MLQ.ai",
+      "published": "Sat, 28 Nov 2026 05:05:32 GMT",
+      "description": "Silver jumps 5% and gold gains 2.4% as metals rebound from 15-month low MLQ.ai",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold demand revives in India, China as price slide sparks bargain buying - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzk5NE5jcTBya25yZVJlaHcxak9xQVhIWDhyaVJkNmVWREI5amlIT3FlR2tSSGlSTmlrZE1teFc1UnNhWEFraUFURW1YMG5kM2xQLS1mZzBkZUZpQ2N2YXhJa2VYa0pyMjRLWi1tYzRCWWpsdkxDMHU1SG52QkJhY1VmajFfODltaklFZWFHWjJ5T3BUWUlqZlhBc0RZcXp2?oc=5",
-      "source": "Mining.com",
-      "published": "Sat, 28 Nov 2026 00:13:01 GMT",
-      "description": "Gold demand revives in India, China as price slide sparks bargain buying Mining.com",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
     },
     {
       "title": "Gold price pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Mining.com",
@@ -416,6 +468,15 @@
       "source": "Mining.com",
       "published": "Fri, 27 Nov 2026 23:42:50 GMT",
       "description": "Gold price pares gains as Fed hike risks linger, eyes first weekly rise in three weeks Mining.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Today: Gold Rises 2.42% on November 27, 2026 - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2lCRFlOSHY2TG43WmpHMmFfTWxhSDVmTGc2ejVOQzhSbWRGeWxQNGU3QjFWMGMyQnJKQWFzdFBQdXU5Q0xKNWYtTFFGZUxwQ2YzVTAzQmNjTmhKRU5yYUwxMnFDTjNyVWdWbHI0Vm9aM18wcWpGOExnR3Z3RktTejJPb1BfWEhaTHlvS3dBRHVlNFl6SDc3eWM4eWdCVHFmQlJN?oc=5",
+      "source": "USA Today",
+      "published": "Fri, 27 Nov 2026 21:04:00 GMT",
+      "description": "Gold Price Today: Gold Rises 2.42% on November 27, 2026 USA Today",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -447,22 +508,13 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
-      "source": "FXEmpire",
-      "published": "Fri, 27 Nov 2026 14:47:34 GMT",
-      "description": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound FXEmpire",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "E-mini Gold Futures,Jun-2028 (QOM28.CMX) futures chain - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDWnJlVmxnTGZlOWxVU3RBU21NcUpIOTJJOTczMndYLVlFSmplSGpnMkthZTcyaWNxV3BKRTFlWERSZ1RONW9PSmZ4M1FnV05XVVlRLUtmdndrRkVBblpWUlg4dw?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "Fri, 27 Nov 2026 14:41:19 GMT",
-      "description": "E-mini Gold Futures,Jun-2028 (QOM28.CMX) futures chain Yahoo Finance UK",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
+      "title": "Gold demand revives in India, China as price slide sparks bargain buying - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzk5NE5jcTBya25yZVJlaHcxak9xQVhIWDhyaVJkNmVWREI5amlIT3FlR2tSSGlSTmlrZE1teFc1UnNhWEFraUFURW1YMG5kM2xQLS1mZzBkZUZpQ2N2YXhJa2VYa0pyMjRLWi1tYzRCWWpsdkxDMHU1SG52QkJhY1VmajFfODltaklFZWFHWjJ5T3BUWUlqZlhBc0RZcXp2?oc=5",
+      "source": "Mining.com",
+      "published": "Fri, 27 Nov 2026 15:09:37 GMT",
+      "description": "Gold demand revives in India, China as price slide sparks bargain buying Mining.com",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -471,24 +523,6 @@
       "published": "Fri, 27 Nov 2026 15:00:00 +0100",
       "description": "",
       "category": "general"
-    },
-    {
-      "title": "Gold Price Today: November 27, 2026 - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zX1NXTllPckpxeXBCVHlJc0I2dDBaRVRVdllsN19XQUhXYjBxWkx5TjNlVGF4NWx2RDFkSzA0V2FocXh4Z2lrUHMzZkV3a3ZnVXMwZjhZdU9LLWVQX3RyNVVn?oc=5",
-      "source": "Forbes",
-      "published": "Fri, 27 Nov 2026 12:58:00 GMT",
-      "description": "Gold Price Today: November 27, 2026 Forbes",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Futures End Higher, In Line With COMEX Gains - BernamaBiz",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEd3YmtOT0FzOFNDX1pqN3p0LTBhTjBqZloycVBnWV8yZjJpQ3hHS0tyNGdVbFlkVk05OHl5UHpLMTNUUVFLcjA1Q2lNUkpyb0FLWmF0dVVLZw?oc=5",
-      "source": "BernamaBiz",
-      "published": "Fri, 27 Nov 2026 12:44:44 GMT",
-      "description": "Gold Futures End Higher, In Line With COMEX Gains BernamaBiz",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "Gold Retreats More Than 38% From $5,598 Peak as World Gold Council Sets 5%-28% Allocation Range - BigGo Finance",
@@ -518,15 +552,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Central Banks Bought More Gold in the First Nine Months of 2026 - EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZibDE0RW8taVpaRUFoRTZjUDdoRDR3U2JrZHJ2ZFJkZ1psRGdhZUotZGZaVy1yZHQxSXN0U3h3d0dWZ0ZpcXpOWHFNb3JoeWZucmlTRHFGd2xNRDByUkRiT3A2Mk1wSkh6aEJOSlBkQVZTUElpSTNBMXpjenZRQ0tFUnAzRjkwd0ozSEYxRjhqdUU?oc=5",
-      "source": "EBC Financial Group",
-      "published": "Fri, 27 Nov 2026 09:37:00 GMT",
-      "description": "Central Banks Bought More Gold in the First Nine Months of 2026 EBC Financial Group",
-      "category": "macro_factors",
-      "classification": "Gold-Related Economic Factors"
-    },
-    {
       "title": "ECB Consumer Expectations Survey results – October 2026",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "source": "European Central Bank",
@@ -551,42 +576,6 @@
       "description": "Gold demand revives in India, China as price slide sparks bargain buying TradingView",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold (XAU/USD) Price Forecast: Failed Breakout Leaves Bullish Reversal Unconfirmed - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3JVQnRQYTE2SEZGUTFCMHpqUGxvbTRwQnJheEJzbTRXQ25fUWxMVGdobTlodzNOaHFScmJWX2lvQWFNdXBzYktpUUhDdVdsNlpIeDhkc0MxME54MEVjYldxV2dWNFc1M1h4NHpwZDI3MVpMUE10dFlZNUl2WlB0aVpoUjhBUnZjc1Rfck9SdjZsUVpocGxiZmphclRQNWRMc3FuY2JxdnhMNTlfSV9lWk1rUFpMaDBxSG1neHdVeVdJV0hPVXBONXln?oc=5",
-      "source": "FXEmpire",
-      "published": "Fri, 27 Nov 2026 06:01:00 GMT",
-      "description": "Gold (XAU/USD) Price Forecast: Failed Breakout Leaves Bullish Reversal Unconfirmed FXEmpire",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Appendix: Methodology - World Gold Council",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1R3MUg1Q2QyQlJocnd0eFVLN2I1aVJ5ZFI1TXJicnZ0aWVaeWNUeHRsYW1Dd19ZbkgwNUVrZ2d4NXZRaHJndkxraXRrOUZQTFBzOUZGN1pUb0RMYW9WaGh0UXFMcUxhQUZjZURfX0Z2SkdkVUhuYnVCMjZMS0lsYWdTUW1keUxwWFB6ZmtWakdHaWViTWN6eEZiLWxkM2dPODZnNVBSU1d5c0laRzh1Mndwb2pZc2xN?oc=5",
-      "source": "World Gold Council",
-      "published": "Fri, 27 Nov 2026 05:03:52 GMT",
-      "description": "Appendix: Methodology World Gold Council",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "What the findings suggest for industry participants - World Gold Council",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3A1TzVtOUFKZFNVTlFfZVpKNE54MlNBWG53clhwYy0yS0ZLQzgycmVvUktwME90QmVGblBHUW1PUU02cnBlbjIydk1sc1RpR201bl9pXzZXVGh1VHpUcW55WkQxbU1Ub2l1UDlZd3VoUVhNNmRVblJ4Y0Q2Mk11UHl5QmhEM2xPczVIQU5kc3NtVnJxOGp6TUJ0aGppMVoyT0QzMjVYc1JwNmdqS3RManZ6OVpTdzky?oc=5",
-      "source": "World Gold Council",
-      "published": "Fri, 27 Nov 2026 03:49:58 GMT",
-      "description": "What the findings suggest for industry participants World Gold Council",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold Price Forecast: XAU/USD eyes weekly gain after hitting 15-month lows - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGNmNnU5UXhtOGNEMUxoOW9MbnV3dlBTMVZqUGRsTUdJMElMTWxNOENLSW94TTlUVGJIRUhHT2pYOUJKOENtcXNzMXNzNEFfV1FUbjQ4ckJnLW5iUkRvUVgyMkg3VVVWVFYzR0dyYnhQWTM2Ym9mTVRhNEc5NVlScV81b2xVVmoycjd2MHoyV3JpcF9wb3N0ak9vQXh1cWlLQy1yal9rSy12Rmd6cmMzclpfRXJCbVZuZXhn?oc=5",
-      "source": "FXStreet",
-      "published": "Fri, 27 Nov 2026 03:48:04 GMT",
-      "description": "Gold Price Forecast: XAU/USD eyes weekly gain after hitting 15-month lows FXStreet",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "World Gold Council: Chinese Investors Can Adopt a Two-Tier Gold Allocation Strategy - TradingView",
@@ -624,6 +613,15 @@
       "classification": "Gold Supply and Demand"
     },
     {
+      "title": "How Currency Hedging Isolates Spot Gold in the Global X Gold Bullion (AUD Hedged) ETF (ASX:GHLD)? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVF1WVZmZEpYaTRNX2QxWk9GOWkzT2I3QjBtQjlROWtKd1pNMTJ3TllMNFNDM3A2cUU1bGc4aFpBTFY3UXYzOWhJdVJ1a1ZZNHBVRVRibXRJcGlYYjFQMzFlQWQwcU12NXNQRXRISnRHRGxVZ0JYNVhxU0pmMHdVVUxaaXREZU1qLVlhWU53NVMyZmN5eHJSalpEY0FMWTVIZ3NQRDM4ZkJfWXF4R0tHQVUtckthY19OYlJaV1Y5LXNIVVVlYlplM0FobGdrbGNSWjRN?oc=5",
+      "source": "Kalkine",
+      "published": "Thu, 26 Nov 2026 13:30:00 GMT",
+      "description": "How Currency Hedging Isolates Spot Gold in the Global X Gold Bullion (AUD Hedged) ETF (ASX:GHLD)? Kalkine",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
       "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
       "source": "Bank of England",
@@ -632,30 +630,12 @@
       "category": "general"
     },
     {
-      "title": "Gold Futures End Higher, Track COMEX Gains - BernamaBiz",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uRmJwWVRFcEtMUXFXRHNKVmlLSlEtbThsQnZwYUt2RzhIQ1IxbFcxNzVvVmdiVUtBbDd3Wm1jUkxKTmZBU3dDS3Z3amhlbnlVQk1ZRllWNVhWUQ?oc=5",
-      "source": "BernamaBiz",
-      "published": "Thu, 26 Nov 2026 12:46:18 GMT",
-      "description": "Gold Futures End Higher, Track COMEX Gains BernamaBiz",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Meeting of 28-29 October 2026",
       "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
       "source": "European Central Bank",
       "published": "Thu, 26 Nov 2026 13:30:00 +0100",
       "description": "",
       "category": "general"
-    },
-    {
-      "title": "Gold Price Forecast: Lower Yields Fuel Rebound Despite Fed Hike Bets - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlBUYWVDNmx4RVZ4X2JpNHlocy03NmI3YVIxQkhUWkphRG0yTVZNc19nVk4wS3JzUGpDNUhoMVV6LUp5Zk9sRlFFYUxhd3FNbm1xZWJIaW52NV9TTW04YmE3YVNoVk83OWlCMW95cnFYNWZ0OTNPb1Z1bGVmSW1nUnlqNGVQeFB5MjBIa1A4RTdaOVZxY2JUQjVLR2llSnRhRGZoZ0JYTnE2a0V2V1hwR2toX20yY0VYa0E?oc=5",
-      "source": "FXEmpire",
-      "published": "Thu, 26 Nov 2026 11:51:44 GMT",
-      "description": "Gold Price Forecast: Lower Yields Fuel Rebound Despite Fed Hike Bets FXEmpire",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "India’s Gold Demand Surges as Lower Prices Drive Festive Season Growth - FF News",
@@ -675,11 +655,29 @@
       "category": "general"
     },
     {
-      "title": "1-Ounce Gold Futures Calendar - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zTk5Fb2wzX3BJeDVtTWVnNFZQQWx3WVEzZ09VTHduTHZWWXVkNXlNcS1PN2N4Y0ZhUHh0cU53TjBHdkNSRFdXWHVRbExLUnBPZWM2dWQyWkM0ejlSOG5oM0ZNNXoyMWtPOGdYdHVXVkVPQVMtSXJEZFZB?oc=5",
-      "source": "CME Group",
-      "published": "Thu, 26 Nov 2026 10:10:26 GMT",
-      "description": "1-Ounce Gold Futures Calendar CME Group",
+      "title": "Gold ETFs: Same gold prices, why are two funds gaining while others have negative 1-year returns? Key factors to check - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUUwxLW0xakp1WnFNaFRTMDlDbXhNMmRsWnp6cHljT0tHMmpPRHRvWkJfSXJscmhrak1zbGZxRjRwSTJtMVBpeFIyVm5aTHQyNFNJOXhkNk1SeUpzVWt6V1YtSmtCZkNRbUxHM3Nzbk0wQXNpWUZ0ZkZoejZMc1FQSlY0SmtZa0twYkpYYmNaSlB0QmR1cktYMTNOUTdUbk9rOTBnSzJETFpxQ1J4NHhOeW4yM0FZSVRvcVRRYVlUYUZrNl9vcklxUE92SlVKUVR4LTZrdmRGQWRHRFBHMkw0V015bHdHLW8xZTVReVkzb0ZYYW1oNGNpOXg5OGRWQjE5aFJDX1d1QjItYVVYYmxpLdIBlgJBVV95cUxOTGJ4MEpOQXBqTGZfa2FYOF9pTUpveU4wbGJGWDN5NHhDc0hRMG9BWm9NUHoyOFFFeFEyN1dRQzJrSzNZVkZMODhuUjRaVm1VYTdyRThPZWN4TlJRTlhBUUtPZnd4VDVXZGxuN2FicDl4ZmpiUzlKa1A5dVlTOEZzeWpvWEZuanVKZklGbHg4a083TndKdW9uMkRieWhEaGl3MG9yeGRJaWRFbmhSOWttajJzVTFoTElhZ2JZUHFHTFdVbGZZSU1iN2ZLaTlUSFRqQ0FESGI4X3lQUGNEU3pDMTVWajZlb3RSbXJXcDJSMVJlWEhyTVl2dEZSbGpaaHlqMmNFVkREMnppS1p1ZjZNVWhVSHJVdw?oc=5",
+      "source": "Livemint",
+      "published": "Thu, 26 Nov 2026 10:23:53 GMT",
+      "description": "Gold ETFs: Same gold prices, why are two funds gaining while others have negative 1-year returns? Key factors to check Livemint",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Futures Face Critical Test as $3,445 Support and $3,619 Resistance Loom - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWhUUHN1VWpVTWFHLUVqZjlBV0RiS0ZZLW1CQ3VmeGlYRXFCX3FaYmhfNW1qaEhlQWthRFpHaHdMYzlHUUt4M2xFMnRlOElQV3VZaTJOQUd0cmJQUngyTVpPXy04blR0d3p6Z1pxR2tfOWdyWkV6RU1zZ1J1aEJNNTRkZXpUY0pSVFRSNFZoelgyZ2VLaHdvRnp3dl9sU2hUTHkwbnMxeE9TTHI2WUdDU2JzdkpOaXBi?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 26 Nov 2026 07:59:29 GMT",
+      "description": "Gold Futures Face Critical Test as $3,445 Support and $3,619 Resistance Loom Investing.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Futures Rise to Rs 1.23 Lakh on Firm Spot Demand - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3Q5NzJSRG5GM0JpV2ZYS2g5OGcyZ0ZrZE5wVlRiSzM1N1RnajBmc293OFhBREszQ3VEaXNJTTY4T0hKdUh2NzFZSVlUbkYzaXBtTUVwSjdrcC1nOGFGOFp0bmlxdlNCamNQRkplUHV4d3owX1hrSzNKSkxwaWhrNkNtcUJOSnFpczFQMk5IZ1BleTBRUnhaSV82cFI3dGowU3FSNXNjWTjSAa4BQVVfeXFMTVI4eVVDUEJrUXJzUVhaWjE2SXlDZnZLZVlSYlFid0N5NkVkMnd5OEt5dXhCVS1ETmFFZXdhckIwbnFyTnEwSHJINEQ0RE9sR1YtNnItZUp2VUcwVmMtOHI2M09IV2dQdndncFd2NngtV1FWai1LaUltTFEyN00zNUJuZXhPRVBLSmJBNzEzZFhNeVplelhiUXJKdWpFU3NSTEdlSmdMRnl1eGpQVXlR?oc=5",
+      "source": "Rediff MoneyWiz",
+      "published": "Thu, 26 Nov 2026 06:58:37 GMT",
+      "description": "Gold Futures Rise to Rs 1.23 Lakh on Firm Spot Demand Rediff MoneyWiz",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -691,24 +689,6 @@
       "description": "Santilli says Argentina's gold reserves are 'perfectly safe' Buenos Aires Times",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "LionGlobal Singapore Physical Gold ETF (GLU.SI) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xN2c3Q2I2UFNkZTdQWVAzcVlmcVVGT3lOaEhGOWVUOXV4WHBGLUtQTkFUUmZmWFBuemRTRTFmS1JmUE9JY0dWdnBoemNabXdNVHM1dw?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "Thu, 26 Nov 2026 00:14:53 GMT",
-      "description": "LionGlobal Singapore Physical Gold ETF (GLU.SI) stock price, news, quote and history Yahoo Finance UK",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold market extends slide after U.S. inflation data reinforces rate-hike outlook - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3VwaWtEZ1hWR19qN01iRUlBVmEwVmhmdUJxdkNMS0U5SHVSMy1zU1U1OTRGTFpNd0ZjSmI1ZkRibEItdUpGTWVQVE91c2NwLUhqbW5pS2tUMmZVRVluWWtsWGJXX3laTWtmUDNRZUMwcFRXYzhjd1p3eDV1b3FqTGZhX2RKOWdnMEpJb2hGOA?oc=5",
-      "source": "Traders Union",
-      "published": "Wed, 25 Nov 2026 20:39:33 GMT",
-      "description": "Gold market extends slide after U.S. inflation data reinforces rate-hike outlook Traders Union",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -769,15 +749,6 @@
       "category": "general"
     },
     {
-      "title": "Micro Gold Futures - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85T1NJYUR5LWdrODNLWE0zWmxzbVdyV3NMdWZJLUpCLUVzazFUT0o1M3JvQVd4YWgtTk8zSERyNUFmTDhUZnJoRUgzOGx5N2I1SE1TUXI1UzdYVVZPSU44a255OUcyRFRrUzNuMml3?oc=5",
-      "source": "CME Group",
-      "published": "Wed, 25 Nov 2026 09:06:12 GMT",
-      "description": "Micro Gold Futures CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "source": "Federal Reserve",
@@ -794,15 +765,6 @@
       "category": "general"
     },
     {
-      "title": "1-Ounce Gold Futures - Contract Specs - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVG1JYmxuMFpwUVBhOUhXdGRZYXRaU0pTR1J5Vk91c0lmRWhpaENKb2xUcGQyMkNXZGFQUUZFZjBZRTA5LVhKdXFJWENzbVpGMU5wcXByTE4yVFlWTlNWdTJtT2syNXh4dEFROWh6VXpKMFl4aVE?oc=5",
-      "source": "CME Group",
-      "published": "Tue, 24 Nov 2026 14:12:56 GMT",
-      "description": "1-Ounce Gold Futures - Contract Specs CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold Futures - CME Group",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
       "source": "CME Group",
@@ -810,24 +772,6 @@
       "description": "Gold Futures CME Group",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "World Gold Council brings digital gold trading to life - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXFmVUxBQ3VJVlRfWWhwdDRkTTFYaFVadjZ2RXZsMUVVaWhKaTBsd0NDYlp5UEI0WmxPOW5zQTRLTGllVEpKR3k5YzVlNW5GU2ZGX0JCZ1M3RTZ3T3pWeDhqYTBwbjY1VnkzOTJQemdMLXZ1aDNYNjZoMmowQkstd3ZDRGQ?oc=5",
-      "source": "Mining.com",
-      "published": "Tue, 24 Nov 2026 13:12:20 GMT",
-      "description": "World Gold Council brings digital gold trading to life Mining.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "World Gold Council completes first live trial of digital gold system with JPMorgan, HSBC and StoneX - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xUEVUSjNscUMzQzd5UkFNZHp1NzdXYVBERk9NSG5ZMF9HM3FNVUt5VXJmVTB2dmhiM3lvcTZmTEtSMlhYeDBaU0Z2TUl5R2xLTVRlMUwyaVpUUWVWVG5NSGl4aEU5YXpjUE5j?oc=5",
-      "source": "Crypto Briefing",
-      "published": "Tue, 24 Nov 2026 12:19:46 GMT",
-      "description": "World Gold Council completes first live trial of digital gold system with JPMorgan, HSBC and StoneX Crypto Briefing",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
     },
     {
       "title": "World Gold Council facilitates first live transactions using Pooled Gold Interests - World Gold Council",
@@ -847,20 +791,11 @@
       "category": "general"
     },
     {
-      "title": "London Gold Market Gets a New Playbook: JPMorgan, HSBC Complete First Digital Gold Rights Trades - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMWJTd3VoNzRHOC1OaXpwclZSMUtXLVYwTk1TRG41R2VGSlEwUHVoZUJ5Q21RZW95Wmg5emQyNkpva3l1RllsUGRqODZFb0EwWGZLeGZoZEh4MV9fa3BxVjRQaUU2S0tfNHNkNUpVa1BEd2wzOXc?oc=5",
-      "source": "BigGo Finance",
-      "published": "Tue, 24 Nov 2026 10:05:00 GMT",
-      "description": "London Gold Market Gets a New Playbook: JPMorgan, HSBC Complete First Digital Gold Rights Trades BigGo Finance",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Futures Rebound as Nvidia News Lifts Markets - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1lDUDJKYnppMTFtNDdCYUoyWkVjdTBJYWpOaWY3OHFRUTMxT0VSUTR0UWN4SEFQVVZJUlhqNjU4OFlDeXdHZkh4ZUFFSTNzWXhEcWpRQ0h0eVk3Q1ZmU2I5OURqdnhEc1hlQmRDcGVVLXZ5YW8yTWQ4dWYwRHE4V0dLTGZhd0p2S3A1V0l6MUs4M3RXaFh0TlJDZUdQYkdPRWNoclFEMl9sY2JTQzNZcDJn?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 23 Nov 2026 20:10:00 GMT",
-      "description": "Gold Futures Rebound as Nvidia News Lifts Markets WSJ",
+      "title": "Spot gold gains 3.5% on 23 Nov after hitting 14-month low - Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IejR5NzI3XzRTWDE5Y19XRGtHRFdXNnZGdlpDSHNpVlhUYmZJd050RW52UjN6cEdrWDNQc1pqeldwZTI5dFRiVTlEYTdienNIdFpqdkJhSzQ3SUI4a0RaMWZ5Y0lqXzZaS0gyNkZaODRUaHlKSkE?oc=5",
+      "source": "Nation Thailand",
+      "published": "Tue, 24 Nov 2026 00:36:00 GMT",
+      "description": "Spot gold gains 3.5% on 23 Nov after hitting 14-month low Nation Thailand",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -889,6 +824,15 @@
       "category": "general"
     },
     {
+      "title": "China Gold Reserves Rise for a 24th Month as the Price Falls - CEOWORLD magazine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeHZhNFN4OHVWNjh2V3BDYzNZVnlhRUNwZlptVG5Dc1l1cl9hYU1KQXhYNFd6c08zQndlZlJRUE1GSXM3OUJ1TldVTk54OEN0SmpYRnZYaUVlYnJyakxsOUJYVWRhMFUzZTBIWnUwYXYtRVdsbkRyd3VPVnZnMkZVUjdGS0YyVXpNZWtGTXpCX25kQXM1b2N3NQ?oc=5",
+      "source": "CEOWORLD magazine",
+      "published": "Sun, 22 Nov 2026 06:52:02 GMT",
+      "description": "China Gold Reserves Rise for a 24th Month as the Price Falls CEOWORLD magazine",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
       "title": "Federal Reserve announces College Fed Challenge winners",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
       "source": "Federal Reserve",
@@ -911,6 +855,15 @@
       "published": "Fri, 20 Nov 2026 09:30:00 +0100",
       "description": "",
       "category": "general"
+    },
+    {
+      "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
+      "source": "BullionVault",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "description": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 BullionVault",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
     },
     {
       "title": "Gold Demand Trends: India Focus Q3 2026 - Seeking Alpha",
@@ -956,24 +909,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold futures fall below $3,700 as hawkish Fed lifts dollar. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdTZNdHJqdS1tNVdfYjF0R05qLXNwai1kSDJNcUZmU1F4bW1YMUN3bHJIZ0FDeTZzS0o4MDlWNGgxOXlIVXo0ZGJTLVhybUJTaVVtcGozRDllSnA2LTljLUc1TDVib3BkdzFBTUVhb1lta1FYNW02ZDBpN0w3WFRGNFFpNkhacnlSZzBwalVRVVBPVURtQzFRVktUdVJKVV9jZ0tYZnBIcDJwZ1JIWi00?oc=5",
-      "source": "CME Group",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "description": "Gold futures fall below $3,700 as hawkish Fed lifts dollar. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Spot gold posts worst week in 8 months, futures notch worst week since March 2020 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWhlcGZRdlhUV29DbjZlRm1XeHYyT2NSYmZ1RlVFdFBNN04zVEhSOXowcUxnYU5UaTM2bDQ5SmFQRkJJQlZRZjVaTkhwdnhBT1I3bXFHaGFRUmV6cWo5SG0zQ2I2T3Z1d1BFd0hLRXVUc3BiMW53M0E1aG9ZLVowcjhfQVdvZzk2aXYtYmd4T19zeUZhbXlN?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "description": "Spot gold posts worst week in 8 months, futures notch worst week since March 2020 Yahoo Finance",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Minutes of the Market Participants Group meeting – 18 November 2026",
       "url": "https://www.bankofengland.co.uk/minutes/2026/november/market-participants-group-meeting-18-november-2026",
       "source": "Bank of England",
@@ -1006,23 +941,6 @@
       "category": "general"
     },
     {
-      "title": "Spot gold at $3,775/oz after U.S. housing starts rise 9.9%, building permits fall 7.4% in October - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXREYm85LTRrQUdrclNDaFJrYms2djZpNkg5ZWplTW1iVWlicDhiX1Y0LTVYQ0c5MmluV3dCSlNuN1Z1Qm84UUhMQVdjMjhPY2FfODI3QkJiN3R3c2RHVmxEUkRQVWJQeVdXTk5tYWMyamhIRjlnWFZJYXlpRHU1VzJwU1RNUndrSjNGT1VtY0MybXFCN3VoaV9lN18wQjB2aVBnMlZKM1hDNmJBQXRZTXhXelRNd2c0bTVR?oc=5",
-      "source": "Kitco",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "Spot gold at $3,775/oz after U.S. housing starts rise 9.9%, building permits fall 7.4% in October Kitco",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-      "source": "European Central Bank",
-      "published": "Tue, 17 Nov 2026 19:30:00 +0100",
-      "description": "",
-      "category": "general"
-    },
-    {
       "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX01TX2R4cG4wLTNVNTBJcWI5UWdhTDdXRi12cVA5N2NoZHJFbkpmZ3d0Smx2WHdMVHozR2NTQUwwYkRLVjVpdVZrZ1NQQ0VlRzNTSm5GX2hCeGhBRlE5eVJCS2xEcTl2dC1GQXZJZlNUbHJxZ09BVkh1bWlUZ05PNndSN2dWLXZUQjNFLUZTRXFtYmktWnpnWl9n?oc=5",
       "source": "World Gold Council",
@@ -1050,15 +968,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Election Results May Put Some Shine on This Gold ETF - ETF Database",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0g1U3g4X2FTeFlzZ1J4aWNEeUt0NmVDQXFlYmZSQkxaNDRVaFpUQlV0WjB4emNLa0hROUZuM1VnZk9mX0cyMGhCNDYxamQyZUxNek1sZTlDY0RNM2VTbjVaUUR3enJMd3dMYmRIVUs3NnZ5bXpTQnhNeGJ1UXYwaVpoRmhRNnRvbFVTVjNpOEE0RlpS?oc=5",
-      "source": "ETF Database",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "description": "Election Results May Put Some Shine on This Gold ETF ETF Database",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
       "title": "Agencies extend comment period for proposed third-party risk management guidance",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
       "source": "Federal Reserve",
@@ -1080,6 +989,15 @@
       "source": "Kitco",
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "description": "India gold demand stays firm as lower prices draw festive buying Kitco",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Central Bank Gold Buying Surges 42% as Prices Dip Below US$4,000 - Streetwise Reports",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORklGZ0xpd2dxTXk1bW5aRnNpOEVmeU5pZ3lYZ0JJUWdTQkwwMWl2eVJtWEdFcGZHcWx6VG9BcnE0QlJuem1pWXhLenNNZURERDFzdWZtY1FqMEw5THo4S1oxZHBrSGxkWmNQeFNheWtjUGdWUm1PakQ4NjBaQWpNM0E0dVVTZE5jRkxaV2V5RVZfN09lZUYxblFrSzB6c2l2bUJzUUhDY1ZaOWR4NnJhS0dfdW94c21PT2N2UXlR?oc=5",
+      "source": "Streetwise Reports",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "description": "Central Bank Gold Buying Surges 42% as Prices Dip Below US$4,000 Streetwise Reports",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
     },
@@ -1106,33 +1024,6 @@
       "published": "Thu, 12 Nov 2026 16:00:00 GMT",
       "description": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
       "category": "general"
-    },
-    {
-      "title": "Gold futures test $4,000 support as rate hike expectations rise. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS2l0QjkyR1dReGUtT2xOMnp5YnJnV1YwYU5LSGdWMkVVWmNOZ1FpeG1WZktUYjhIZUJUQlBxZ3l2TDFNYm5FVnRtVGNMeFBVc0gyR2VNRXRRTmtmeHRqS2V0VFpHcnBTLTFMVnkzRjlsaUxja05PY01rbjlHTVZUb253em84dlpwSWpjQzdTVkE5QjQxOXFWM0ZWTDdSNUtrX3RrX0NqR0dtb1VBdzUxUw?oc=5",
-      "source": "CME Group",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "Gold futures test $4,000 support as rate hike expectations rise. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "India gold ETF, equity fund inflows ease in October - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmwyLUwwUWl2S283cFhlNElveXhTeVhxR0p4TjhQZkxGelZneXUyaVBoRDVZMEJ5OV9hcXhfdXVfVzhrcE52Z29BR3lPSlNHYTNTZVBIVHVoOEFhNzQyVE9iYjlDME9sMEdaVkxrV2h4enVRV2stUlBKNnJPd3lrRlZfZzFlXzVRelpMWWNtb3JtR3NDcW4tSXQ4bTh2cXdQYkxrMjA5V08yOU5MQU9kcHVGS3R0T2wyaE5Kcw?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "India gold ETF, equity fund inflows ease in October Reuters",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Abaxx to Launch CNH-Denominated Singapore Gold Futures on November 16 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkUwRkRMRFJRNGIzdVFubl9lLWtBWHVuVFgtQmYyemw5UXp3U05IdW9FTHQtdDdCTEFrTFFmNjdqbjZvYm5tcW9Bam8wSHNoVm1CRmFlWmpncHd3a0EwRVVxcGR2VkZWZ1JhUFY5R3dNMjhidXNlQjVxSVdmS1ZpMTlUVlh1TldEeF80WEd3bl9Cd3psMnJFOEN0d1lXU2NHelRNWVNuaHNLSXla?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "Abaxx to Launch CNH-Denominated Singapore Gold Futures on November 16 Yahoo Finance",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
@@ -1168,24 +1059,6 @@
       "description": "Aris Mining Increases Segovia Gold Reserves by 28% to 1.9 Million Ounces Yahoo Finance",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold futures slide to five-session low following CPI release. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW8tSTVhQUpSeGV5MUhNeWVsM21qRzlBdXdjVWsta09DTjFIR0RHT1l0cUVGWW94WWVka3haQ0ZEd2ZzN3Ixa2Zxa0stelljX3BGV2NTclpaMnNhLS1FM1pJWi1JajlHN2ZXNFQ4NFVyMWhtUmJDMmM2NndEelIwWVZzUVFSUGJCSThQWXE0SmFmZTZrdUFBS3Z5bzZnQzdtdlhwNEppTmhHekQxc0lOVQ?oc=5",
-      "source": "CME Group",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "description": "Gold futures slide to five-session low following CPI release. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "China buys gold for two straight years as central bank demand remains a key pillar of support - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnMwUHdaakNobncwZG8wWE41M290UThlMmQxQV84UkRuNThLMDdwcU9JWWVKTVUtN0hiWS1nNDNqYUVocXdYZVdjSlpUN0FjamdpRGtFSmNIbk9ITGl3Q0Q4LTJ0WC1BTW03cDBIaTY5MldITlJDVVlsdVZQZkpqelJfSnpSeF9MWGRnOTZXWndsdmFIVjc5bEVNZ28zWThaaXI4VVVuVWxGbmtVOUZfZ24tdmlZX1RUbTA0?oc=5",
-      "source": "Kitco",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "description": "China buys gold for two straight years as central bank demand remains a key pillar of support Kitco",
-      "category": "macro_factors",
-      "classification": "Gold-Related Economic Factors"
     },
     {
       "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
@@ -1230,11 +1103,11 @@
       "category": "general"
     },
     {
-      "title": "India Gold Demand Gets Festive Boost After Price Pullback - Bloomberg",
+      "title": "India Gold Demand Gets Festive Boost After Price Pullback - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFBoUTVNMERxc1FZRjZJYUZJVkl6UFYtLUtLNzRPZG1TcHZuemppWmxCZ2VjV2dBMEdKZ1ZqbVg1YnV2R2pzZWJ1MjJKeWZvbVZZSXB4dXBxTUpBZlNZTG53MHVCeEcxa2dfWGZ4UVowS1hCaVpodXJxSXVaMXplVHA5Z19PYXJrYmJINXkzcnRmcFozajQwak5BSzJqWDhCWTdpZDgzaVJxdUJp?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "description": "India Gold Demand Gets Festive Boost After Price Pullback Bloomberg",
+      "description": "India Gold Demand Gets Festive Boost After Price Pullback Bloomberg.com",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
     },
@@ -1345,15 +1218,6 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "4 Best Gold ETFs to Hedge Against Stock Volatility - NerdWallet",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aLXhZNWpHNFNaZUVwT1FMTkpQYVdEMVNlTXdFSTRXa2pLWWJkM0VCdWE4QXBEN25FU3RrU05fVmdxQmdpZzNrQWotckl4MGpyRHFseTZaQlFDZGVESDlYZ0JwMnJqSnhw?oc=5",
-      "source": "NerdWallet",
-      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "description": "4 Best Gold ETFs to Hedge Against Stock Volatility NerdWallet",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
       "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
       "source": "Federal Reserve",
@@ -1403,24 +1267,6 @@
       "category": "general"
     },
     {
-      "title": "Gold futures rebound above $4,000 as Middle East tensions ease. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVZWT254U3ZraGxqeU00Z19fbHlPd2dXc2dERFJRUlhpcmt2UWpPc0R0SzFpd3ZvOUdHRmxJOXVxc3hBd045bFVOVW1NNVlsMGZyY3hkSTF3Q0hMa1Z5NWlSSlNmenNtMlRrM3k0dEJwNHp2M3BYbDZhcjhtNW1xd21MWkVnY0N5cFNGcDZJUUdUMmQ4a1FkVG1RMlc2S2lBSmQ4NWFIcFdlUHFjQkVB?oc=5",
-      "source": "CME Group",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "description": "Gold futures rebound above $4,000 as Middle East tensions ease. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Futures Pick Up As Oil Prices Pull Back - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEUzczY1OVI5N1h6YUVnSVdzUE54dnFaeUNDcEhEWEx5Z0RzS0ZKRUEtVDhldjItNjRTUVQ2UjVqZVdfeXJtMUhVUmMyTWY1M3ljcjBSOGdhVmo5SEZ2VGV2RFBHSnhwOVdXWDYxMVBjWE9NdFFNZTlkNHFPelluaGxib0lRQzJfS2RsMnJoWV9RY25w?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "description": "Gold Futures Pick Up As Oil Prices Pull Back WSJ",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Regulators unveil plans to simplify Senior Manager and Certification Regime",
       "url": "https://www.bankofengland.co.uk/news/2026/october/regulators-unveil-plans-to-simplify-senior-manager-and-certification-regime",
       "source": "Bank of England",
@@ -1437,6 +1283,15 @@
       "category": "general"
     },
     {
+      "title": "India gold market update: Seasonal demand shows early strength | Post by Kavita Chacko | Insights - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWEzUjIwdDM4SThRaE93WDdjSWdGbjVyZXVEdnIzYXNyMG9WYjJPdHZVelVzelVYQXVyaTg1NHRfRVZaMks1QkVxNWR2eGI5Wm8zTHc5OTZBZkFPV0FFaHhxYkhYRTBfWmFlVDNjX2J4eTJwczhUSi1ZSHZ2aXp5bDNvZ19VVWpwYzFqbS0wOUozWmhIU24zRFZTdnNFY19HdFhCUDl0ZmNyUWNKREE?oc=5",
+      "source": "World Gold Council",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "description": "India gold market update: Seasonal demand shows early strength | Post by Kavita Chacko | Insights World Gold Council",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
       "source": "Federal Reserve",
@@ -1451,6 +1306,15 @@
       "published": "Fri, 16 Oct 2026 12:00:00 +0100",
       "description": "Meeting held 15 July 2026",
       "category": "general"
+    },
+    {
+      "title": "Central Bank Gold Buying: Why 39 Tonnes Matters - GoldSilver",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHh1Vm1rbFRVa1NFX2xqZVQ1TEs5dDVxRlVPaWFJSmR2aF9pWm1oVmZUcENCem1RQ3ZIQ05INmQ2aXp6RHJXQlZwTDFSUkVpb21aU2ZnendvU1E3LXROOEhwRW5oaTNSc045bktwMTlqTk85WDZtTXlrdGdxTFYtZlBvVGNPQ3NNSmZwRGZuZEYzcmZ2aVNPR1hBM09abk5UNXpkdG53?oc=5",
+      "source": "GoldSilver",
+      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "description": "Central Bank Gold Buying: Why 39 Tonnes Matters GoldSilver",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
     },
     {
       "title": "David Roberts CV and questionnaire for the Treasury Select Committee",
@@ -1494,11 +1358,11 @@
       "category": "general"
     },
     {
-      "title": "Gold futures drop for second day despite record ETF inflows. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNHRNb3ZkVWhmWFA0NURMT2YtUHR5bEJPd1hwOGRmQnk1aVFZc083dXVlR2g3WXc2TzNGVE1UWXhXTXlfWC1fLXNRNVQwU05tQVMwempSTE1DQ1FWQ2R0OWJRXzNxbGJCWFN5OC1lbkI1a01YbGlDQm4yMjN4OFRCRTdrUzBoeWxmeW54d3hSejBfZjd0NlZJa3Q2SzB6MFdzYmgyVTlLRmhaSGRORy1vMA?oc=5",
+      "title": "Gold futures pull back from two-week highs amid a stronger U.S. dollar. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXV5bnNDRmpkS2htYTZHSkpaa1EzdFUwTzI1SnpWbVpqZk81ZXNWeDFaZ2xRVGdrNTJEeC1DeVhrWDh3bVlhemVOY2pqU1hBcXFjOU5JX2VaRmowN1NfVEhoVTczQ040SjY2cWVWZXF2Z2NiUDgyODhqZEw5VU9sbXFUUFBkbEhHMFZyYkthb2daQWtIakNfWndGXy1FNlhUNkpwMl9aUnNWYWZYVk9lZQ?oc=5",
       "source": "CME Group",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "description": "Gold futures drop for second day despite record ETF inflows. CME Group",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "description": "Gold futures pull back from two-week highs amid a stronger U.S. dollar. CME Group",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -1609,15 +1473,6 @@
       "category": "general"
     },
     {
-      "title": "Gold futures reverse early gains as high Treasury yields pressure market. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLU9xcnNXWGpycEdhU0ZkT0NNOGJxbnJGMVJZRERHSDB0Z0JsMC1HdVdhWkdZcEE1ZEdzeGxxRGhINVIwb0xWMTV5NnFrLUlQV3dpaG9uTGtxYTF2R1lGbGpzVks2d1k4Y0w1NDhmWjdNLWwtMU1EVlFIN1Y2eG55dU9hS0FNc2xNVDZfUVB2aEhWcHdhYXFhaTZKSUVLZGZMRFRKdnlzYU5XcG9LNk9ZYWxR?oc=5",
-      "source": "CME Group",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "description": "Gold futures reverse early gains as high Treasury yields pressure market. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Minutes of the Meeting of the Court of Directors held on 16 July 2026",
       "url": "https://www.bankofengland.co.uk/minutes/2026/july/court-minutes-16-july-2026",
       "source": "Bank of England",
@@ -1682,14 +1537,6 @@
       "category": "general"
     },
     {
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 September 2026",
-      "url": "https://www.bankofengland.co.uk/news/2026/september/the-governor-interview-transcript-17-september-2026",
-      "source": "Bank of England",
-      "published": "Thu, 17 Sep 2026 14:30:00 +0100",
-      "description": "Following the publication of the Monetary Policy Summary and minutes of the Monetary Policy Committee meeting",
-      "category": "general"
-    },
-    {
       "title": "You asked, we answered: Why are central banks moving their gold reserves | Post by Krishan Gopaul | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbE54WGk2bUFoZ21wdmFvLTVZRzdPZkdLMUJlTmVQZm82UnJnZHlJSngyelJBUHktcjJnVFozcG1NU1g4WXpQRk9XZ2tLZ3FmdzNqb29MUGdhdm9Sa2JKdzRwdkhtdHF2czBXWmMwVEJaWFN6MzdaNHNLRm1ETDkyTUtlWmdsUUVKeUxiRTBhNkkwd043b3VpSWdZSnA0dzQ4MTVCa2txTV8xejVBRktYaXJHLXVGOUNxS0E?oc=5",
       "source": "World Gold Council",
@@ -1717,6 +1564,15 @@
       "classification": "Direct Gold Market News"
     },
     {
+      "title": "Gold futures fall as U.S. dollar strength weighs on prices. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN01VXzVGSDFVLWlCRkdsMzZLQ1dXbUpqMlZPc1RUbENRczlJQ3NwWDF4NjJwaHNWdlVhamN0Zk9XRGFic3pldXRnQ09OZEZDV1hPWmlrS09hS2lHZkV6bWVFeGNzeThuQkwtR2VJVkVqVllpSWQ4RFdXNXQ2WDBURHFMMkIwSGpFMWdWTlJqRWtKUXh2WlFqWFhyejdpdUFKTUJ2V29QaEI3elAyUmtN?oc=5",
+      "source": "CME Group",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "description": "Gold futures fall as U.S. dollar strength weighs on prices. CME Group",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "Central Bank Gold Statistics: Central banks make positive headlines on gold | Post by Marissa Salim | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGtfOTVtaHJlbUFvZlRKNGJfdkpiN2VaYWd6Yzk4akxnZVg2c0tMdlRDVlR6bkFoMVlaMjNSbzZ3X3h6ZG9JSXMzTkVqdFJ1UTJiTXlfNWF2SXZLZ09ZX1dVN3pvNUdrLXV4U1lnaTRUekFZTkx2SHlybDc3dXpoQ3hlUmRUM1lveVl0STE1bGE5c2lka1ZpaXItOC1ybFhzWGdQXzR5WEF2THBZVjBtOUxjUnhfM2d5a204?oc=5",
       "source": "World Gold Council",
@@ -1735,11 +1591,47 @@
       "classification": "Direct Gold Market News"
     },
     {
+      "title": "Gold futures hit May highs as fiscal concerns offset yields. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1E5YmRFYmwtbFdRVVFLN1RseVZGWUZpXzlwenNSNEI5LTY4c2d4c0VvUkh5aGY4cktNbklCSUpWTl94Vm1XY0JpTGhfdFhiR2F0OXpWbTFwMTd0cHFSMm12RzNQSk9jUnBkdVd5bUpqVFNpM2xUc2I4WDdmRGczOHhtVzdJMHdsM2ZkMjE2dWRZX3JodktjbWFqOVYtX1RwNjZ3QWRYZjNOUjZFWnhySQ?oc=5",
+      "source": "CME Group",
+      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "description": "Gold futures hit May highs as fiscal concerns offset yields. CME Group",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold futures rebounded after testing 200-day moving average. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGxfU0d4cjBRdjlJY19kS1llWW1LQ2Vnc1U3S3dvbTRtcUJ5cjRYWC1ndFFmdzJjdklEMllmdHdGeWhvU2N0V3dCR01YWkNSMjl6MTRDbG9wUkZKSFZZTVJOQU02YXM2Y09sQnhQTFBtUmtLSHFFT2dGQU9TV1BIX0FzdVd5QnVrQ0JsLXBuLUI2RFplVzBIOFBZMHFwQVFxa0ZCai1GWWNRdllnS0dEXw?oc=5",
+      "source": "CME Group",
+      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "description": "Gold futures rebounded after testing 200-day moving average. CME Group",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "China gold market update: Strong official sector buying in July | Post by Ray Jia | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0diX0NXMU9LM2thenJRM2g2VTN6OF91b2FieHhmWTVpaUZoaWplalc3RmtfR2tjeExNWmVwdGlrNGJ6VDFhYVBLS2NmRGJwSVVLajIxQlRoTG5qSUphMm45UDZ2d0FGSHdfdUVQNEZWNGtSX2NFWXJnUm5uN3dVZjhscWlNRGJrM3dQd1ZXT1VSQTBfQU9YMDA2OWJCUlhFQmtESUFjOG93SFE?oc=5",
       "source": "World Gold Council",
       "published": "Fri, 14 Aug 2026 07:00:00 GMT",
       "description": "China gold market update: Strong official sector buying in July | Post by Ray Jia | Insights World Gold Council",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Europe's golden heatwave - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RT0ZOOUZqUEFwQi11QVZGVU9qMHJrWWp2dDJsSDhUMUFiR1dKRDBIRjBWRkY1eVpiRmtXbzBSLU9qbDJLbzZHdDIwSnBVb2lRTlp3QVFzT1dNLXhIOFZ1NkJsX21jSWRUWW1SYUVjWEttVHpfcjVmeVRoVjItNjA?oc=5",
+      "source": "World Gold Council",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "description": "Europe's golden heatwave World Gold Council",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Gold futures edged higher as prices held tight range. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmQ4dFU5MTlJRHRqeGJFZzFLdU9YaEFkMGVwVFdOMld0LXFVbDJQUEhjRmNTdUxsOGN4VFk4Ni1Zd0J5UEpYUk5fNzFpanExaGNfYzJlRFhneHA1SGVwejlUUnVoUTJhQXViTC1LVkJaVHZ2NlNOTEpTemZOTTU0ZHhDbi1iVnR5aTBlVFNlV25fZGlLNkFnOTUyT0JucXhNa2RKbVNHQmhQVms?oc=5",
+      "source": "CME Group",
+      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "description": "Gold futures edged higher as prices held tight range. CME Group",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -1769,6 +1661,24 @@
       "description": "China gold market update: June concludes a divided H1 | Post by Ray Jia | Insights World Gold Council",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Dollar liquidity, gold reserves, and US monetary spillovers in a fragmenting world - CEPR",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXZZUVVCSkJJdkx0Znk3dFplamRXSUpBdi15NGxYTjlVb2JOTGtCaXlzWHo4a3poMkF3di1Jd3FEeHZTNGFPOFA3dURWVG15NGxrVWRpV1RwelJzZlp2S2M1cFRiTUplQnR3MTVmZWRRVE1fdFhmeG95cUlpVjIxTFVDaHRna1ZpU0F5eWNzX2tlcVV0VEJJZHowcktXUHJVTTZHdEZhb1hIdw?oc=5",
+      "source": "CEPR",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "description": "Dollar liquidity, gold reserves, and US monetary spillovers in a fragmenting world CEPR",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "H1 flows remain positive - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yODBsMk1xaVlDcEo2YTlGM1FPc1RxY2h2WWl0dGxxTC01M1U0OUp0dVhLdlVVTDBNNGFRMC15VVItNHIxampaMG1GV3pCbkwzVEFrUEpKRDRHeXJ4U2VTQWlqR1dxSGM4cWpTOUV3SDBraEtydjVZVFNHYWI1Q2c?oc=5",
+      "source": "World Gold Council",
+      "published": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "description": "H1 flows remain positive World Gold Council",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
     },
     {
       "title": "Central bank gold statistics: Central banks remain committed to gold | Post by Marissa Salim | Insights - World Gold Council",
@@ -1827,38 +1737,209 @@
   ],
   "gold_news": [
     {
+      "title": "Gold ETF outflows test long-term investors' resolve - AMWatch",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wajR5RjA5aTZMQlRfVVktd0IzanB0cklQVUFPZkpvd1hKRnR3REt1c1JMRWpXZEJFenFrd210czQwWjVCUWxVcEdSVEdHMjlDZDVtVnJCX2M1dXBrb2Y4VkwyR01fenQwN2MxSFB3VQ?oc=5",
+      "source": "AMWatch",
+      "published": "Tue, 01 Dec 2026 13:38:00 GMT",
+      "description": "Gold ETF outflows test long-term investors' resolve AMWatch",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
+      "source": "FXEmpire",
+      "published": "Tue, 01 Dec 2026 13:33:33 GMT",
+      "description": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold FXEmpire",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Prediction December 2026: What the Experts Expect - MoneyMagpie",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeFh6SExkQmJiRkJ5Z2E3YXp2VDFaTTJVaTh5UF9jdUYtMlhvUlNwZ1l0LWMxZ0toaHdtWlE4NV8wRkZYVnRBZUhkeFQ5aWM1cmFuSFR5c0VsbUFLNnU0RzdtRGF3dlVFS1JlbjM0NVJ5TVdaUWQ2SkFuQ3E5OUJYTXhWYkVnTHJnSHU0?oc=5",
+      "source": "MoneyMagpie",
+      "published": "Tue, 01 Dec 2026 13:22:16 GMT",
+      "description": "Gold Price Prediction December 2026: What the Experts Expect MoneyMagpie",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price forecast: Break above $3,700 could open path to $3,780 - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUpxYUptc2hybF9CUXU0YmpGV3M0Rk9RUWVBLUp1QUdFQi0xZkRLeXNoSjJDd3M4QUFWTktQRE1Jbzl6cWItc2t6Vnl3ZXNxdXZuT01CTnhnNmpmM3poZnFOZUw2VF9KSmxCZWtPNzJmejNoaW40R3lDWkVTR1MwME5qdWlsMmxaaFZwVGlob2NnOHBYYXZV?oc=5",
+      "source": "Traders Union",
+      "published": "Tue, 01 Dec 2026 12:20:30 GMT",
+      "description": "Gold price forecast: Break above $3,700 could open path to $3,780 Traders Union",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Emerging markets face mounting fiscal and operational strains from gold price surge - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFFSRC1GSTQtQmdNbFh4eE01WHNUNFA3R3dQd0JKMGVsNkt3LTJoQWhpLURZX1dOUWtyMDdjSGtfLUZxSS12ZUhFUGZTczdaaXJrbDZEZHNrbnZkb3R2YU1Nc0NGc3Y5bmFleVN4OV9WSWJ5MUtENmV2aUVnSXVRVmwzYlhzbWljU1FhMmdTVHNOWmpUSmc?oc=5",
+      "source": "Traders Union",
+      "published": "Tue, 01 Dec 2026 12:19:41 GMT",
+      "description": "Emerging markets face mounting fiscal and operational strains from gold price surge Traders Union",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVXBrYmR0ZFJLbzhwd2UtR3BoMXFmRHQ0cklvSjV1SUhwY1RsZ3VkaE1fT3RkYXB4NG1GS3JpM3dwRGROVmY4ZDNDTEI0cUFaMUFDblQ4dXFWQVVfb2wzaC1takJlOTBmbUhKUGp1Z281Q3VFejNGaGhuakhfUWdrQmxYOHVqTlJJNkhxYkZ2OW1neDMwUlhTYnNXMDlHZWtXSHpZWmFWNGc2Y2k3MFVpc21mWTg4Nlp3eUdKRWxrYThwMzJZalhOLWZmVU1wMTl2Y3JWNFJtVzNVRkFZOFIwQ3BwWmVqNUpUS3NDVjRPd0tmNV9VdlF3RWhQYm5pTnpZQm16OVRwYzNnVmRNQkHSAZMCQVVfeXFMT1QxZktyVm1NTl85M1lHTWpXMDZhRFBVU01wTTBEUmVkLWJZaldyX0hGSTZQdnM1dHFKSDdCbnZPOHFmYXFHRDNTS29iU0EySWJiWWd4SlYyeklSY3dCRzBuYnZZT2M2UTVFWHhDbmtiNF9sRUEwbXljMmpZa09Ba1dlM1VqMXBQUmlmeURmb2ZXUGxfdzM1ZDl3aElYbVN1VjVkZEJ4UFJXajVOSlZ0aDBmelNqcXMzNHZMWm0yQjJWbW9pYVJMU2VveUE5Zl9LX2xkQVZGdHpPeGdPQXJmWXdTYmhmSEJPS2Z2Z3dEWVhLdEhWenJ1XzUyb29IYThJZjNYRDlEM1Z1elV6WjJMZUhTeFk?oc=5",
+      "source": "Livemint",
+      "published": "Tue, 01 Dec 2026 11:41:34 GMT",
+      "description": "Gold price forecast: Why this strategist sold gold above $5,000 and expects prices to fall to $3,150 after a rebound Livemint",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Mako Mining Stock Faces Downside Pressure Amid Gold Market Volatility and Operational Uncertainty - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmtqc1d2cEc2VGFZOU0xOE54STc3LUF4b3RiZllEU1ZpcXlkendqUnU3WlRfbVRTYzRwUUo5TDZMZDlDMUlvTmRIVUxLN1lXbm0zM2lOWDBZek9zQi1RVThYRklYNFV3TU5nLTVQNjNwOHJEQkxtTERuXzJPMXhaWGZuZFlmc19qYzAtbHdFUU5OOHRKN0VBd01LcUtLRC1ZMzRURlVVNWxqYVRxLUFHU1FrNVFsZkVQOS11cHVaOHk1LUp5UTlr?oc=5",
+      "source": "kalkine.ca",
+      "published": "Tue, 01 Dec 2026 11:41:00 GMT",
+      "description": "Mako Mining Stock Faces Downside Pressure Amid Gold Market Volatility and Operational Uncertainty kalkine.ca",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "UBS cuts gold price forecasts to reflect \"a disappointing year\" - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2NoN25pbHNuSEdCX1d1ZDJrdVhlb1NJQ2g4QVBlQlZWSHFvMGF2cFp0YWx1UGF1TjJWM0FDMGxlTVRTRlIwdVdxSkJrWU9FQkdNdHNiZHZIUUlIeWRSaVd6NzJEeVNHN0lpMlNqVzZuUDgwMWVnZTFBVEw1aG5xXzVmRHBfSlhJWGFkNWRRNllKdGNpQnpMN3JtQU5ybGlndjhvTHNzNUczSWlxb1hQZUFnTmRwYThn?oc=5",
+      "source": "Investing.com",
+      "published": "Tue, 01 Dec 2026 11:27:54 GMT",
+      "description": "UBS cuts gold price forecasts to reflect \"a disappointing year\" Investing.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Today on December 01, 2026 - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHFNT0NqX3IzLVV1ZUZXdG1RYU9QVHU0ZDhfT282MWxkaUFSVGp6em45Q3NqT1ZGdllvbkV1dUhxTml0aS1xYnAzeENYUXpmY3NGdFdlZ1VRbzBnNkoxOUdqTUdDY0lwN3dTSTJnaURHY25ja1QydjB6bzhjRDcycG1RaFJhc1ZsaWJpVDhLNHpBeWJBcnJ5MWJNUC1fOHI4YzRz?oc=5",
+      "source": "USA Today",
+      "published": "Tue, 01 Dec 2026 11:11:12 GMT",
+      "description": "Gold Price Today on December 01, 2026 USA Today",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
+      "source": "Beinsure",
+      "published": "Tue, 01 Dec 2026 09:55:50 GMT",
+      "description": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery Beinsure",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price consolidates while buyers defend support and momentum remains mixed - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa05uYkxUaExrcDR4VTh4V1pjcEFLcmdqbTFQTTNsbHdodmtpMC1McHRGbjItWGxxMUY0My12RUtxWHdVdHV6dzF4Q3lYc0Z0TFBSV3ZlWFB2Y2lzZHJpNEdzZzY1WjR2ZVhmQzI2b21reXRXNGROZktfNm0wU1JhbkIzZlpsTm55Z05LWTVNOUdrRDg?oc=5",
+      "source": "Traders Union",
+      "published": "Tue, 01 Dec 2026 09:07:29 GMT",
+      "description": "Gold price consolidates while buyers defend support and momentum remains mixed Traders Union",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold price drops by Tk 1,575 a bhari in Bangladesh - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSlhtbzFHYWJyU0g0OGlYS2Fic0txc19WaDNsMGhiVTJrWEplNFhoLVJ6T3d5MF9wRzVRemtBMHhnQk1qb2JTZm5Ga3poZ245SE5yREx3bUZhTDNOblUtcThCdl9JWmdQNVNmNWhDcGdJYzRkWjhNT1JXR0xOTlJFcnczRmRMSnRSeVIyX3praHFXQ2lkRmdiRWMwTlA5MktMTngzV2hVYVR2Zw?oc=5",
+      "source": "New Age BD",
+      "published": "Tue, 01 Dec 2026 06:44:00 GMT",
+      "description": "Gold price drops by Tk 1,575 a bhari in Bangladesh New Age BD",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMXo0Q3VGd090cUVQeVRwaWpaU3BvcEdIOXdOTS1MaHYyZWRsUUo0cVFlZUxkb04xLTNpUzQ2VmdjM2JJcll1Zk1hVDZYMk1SMnVnbFktdDE5QlVqelBGTWdkQkR6NTk5YXVrellPalo1ZTYwZlhrd3MwUGZFUGlwZkRtM2FyQVdab1NmMEZ2TldOeHJBWUJtTnFhcDB1dncwUWpSU2FVdzUwWUlRNmdkVHN5SVl2Q18tVWI0UU1SRTBtZkVfMVlfZjhyZGg5em1HUlUtTDZB0gHbAUFVX3lxTE5Fajl1cGRqWFNWbVB1dWtjSEZuelV3SU41LU1tdUNJeDRjeHpfcGRlRVF5aWZCOU9qMEFSYWpfQ1ZYY2k0X1VtY3VjSGVLcW9OVWxPWER2dHZyRWxQWlVmXzJGb0NESUY4Nndnc015eTRvQkl5SWtKcTluNVhSNGk4S3JLai1XUzlHZnZxRWVTWHQ1Ukh1UGxaSmRzeGZjYU41b2VFejRuMHF4V19OWXoxcGJkOWhNRlZVTE00cHBtdDZ6MUlBLV9rd2RxTlM2WlVoXzFINUoyejhtcw?oc=5",
+      "source": "Business Standard",
+      "published": "Tue, 01 Dec 2026 05:49:16 GMT",
+      "description": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed Business Standard",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "Gold price rises by Tk 6,823 a bhari in 4 straight hikes - New Age BD",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVFDMnQ3SHlKQ0Qwak9vbDJ1VHZ2QWNLYWJuTXplTjFLaTR0R1NmT1lBMm9ac3FZeWF5dkh1aXlHaTUtNXpfejNaT3I5dW9kdE4ycVR3dm5QVW03MUptTGs0R29GeHg0ZHJJaXRnanBhXzhrVlpQNVY2aUoycFFZSkx4YjcyVXF1MndHVUIwRUVpQnRSMXRDa1pSWWlwR0ZVb1E?oc=5",
       "source": "New Age BD",
-      "published": "Mon, 30 Nov 2026 17:50:55 GMT",
+      "published": "Tue, 01 Dec 2026 05:38:49 GMT",
       "description": "Gold price rises by Tk 6,823 a bhari in 4 straight hikes New Age BD",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Price Today: Gold Falls 1.69% on November 30, 2026 - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUZYb0syYTJ0SS1Pd2xJeUdqWmlnOVU4SXg2QTVRN0Q4U084Zm0yb0xJOUhnUnhJR0JHZm1VdW1SZlF2UlR4OWVaOV9ocWtNMDFHVVZmZ3hXQ3BielgwLUxKVUhDX3B6T202aVJTVkV2dDhSYXZxWEVQUGx5Z2dsT0wxSEFFbHp4MVR3YUFVQzlRWU93NFRXWW1mdV9yM01XT2dF?oc=5",
-      "source": "USA Today",
-      "published": "Mon, 30 Nov 2026 17:09:00 GMT",
-      "description": "Gold Price Today: Gold Falls 1.69% on November 30, 2026 USA Today",
+      "title": "UK to discuss return of Venezuela's gold reserves - Apa.az",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3dlcEJDS1JnV2RZZ2EyQ3pZSE80Rk1mODg0VzdCUzFsMkpJLXozMmRscVJsOGQ2RzJta0twZ2lzY2lJV0hsSDFxTkdRcnYxU2hUNGdTbXQ0RlpIamVoVDlDQ0dSVHg4UlRaLTlSX0FXcHlPeVBoNnRDZG1yVV9pQkdCc3g4d3M?oc=5",
+      "source": "Apa.az",
+      "published": "Tue, 01 Dec 2026 04:53:00 GMT",
+      "description": "UK to discuss return of Venezuela's gold reserves Apa.az",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 1, 2026 - Mitrade",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGYwUzdyNnZXTGk1SGVkSWxac0pjS2k5WlRiRFcxcG1NY0pYbFhza2JuZ19DcGxvcHF2dm9KRXhHM01iZkdwYmM4SWNVNVBJWFJ2RENtMlVJS3EydEV2bENraDcydTRXd2xnSGNjaUVPSEJybEU3SEJ2bzE5TjdjQnpXdHVjNUs5RFRILW16MnpQWE13NjhlczB3?oc=5",
+      "source": "Mitrade",
+      "published": "Tue, 01 Dec 2026 03:44:19 GMT",
+      "description": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 1, 2026 Mitrade",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5",
-      "source": "FXEmpire",
-      "published": "Mon, 30 Nov 2026 14:44:42 GMT",
-      "description": "Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise FXEmpire",
+      "title": "Gold Price Forecast: XAU/USD retreats further from one-week highs ahead of key US data - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc3RNTlFKbThvQkJiUEhWczVMc29wUXhIaFZqU1VhbkZ5Mm1HSm14OEFYVXlVVlhYVXE2YmMtSm5IVXV0QzFGOU1aRVpzWlpnMjFaUU5YclBjZWh0aTNXUjBQWUFpbVpNbGVWTE9NbVgtMm85SEJMV0FlaW41TVVyYkN0YkE2VktYRl9QbjZxa1RDa0dFWkltOEtidGxhMzd5VHNzazZ1bVRSTjVhdnVmdjZIbW9HSVR2SmJ4aXV3RGNQS0docWg5RFhiLXc?oc=5",
+      "source": "FXStreet",
+      "published": "Tue, 01 Dec 2026 02:36:26 GMT",
+      "description": "Gold Price Forecast: XAU/USD retreats further from one-week highs ahead of key US data FXStreet",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Spot gold prices fall 1% to $3,616.70 per ounce - MTV Lebanon",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXYTdnbmgwaGFZakV6d2VKa0xka0hkVWFhdnNTTnMxeUFvdWlnbTRMMlhoSjF6NlI1SjF1OTV2dVpJTnRlSlpfcXY1bld0VUU?oc=5",
-      "source": "MTV Lebanon",
-      "published": "Mon, 30 Nov 2026 14:18:00 GMT",
-      "description": "Spot gold prices fall 1% to $3,616.70 per ounce MTV Lebanon",
+      "title": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IX0d4TkVheUpQcFBFSWFzaHViSmFtMWlLeDNueE44bGhoZFVJMmNJQktsQms3a0k3c3FhWkZmZEh5R3kxOERVM3dmNF9wMUR6RXVRZ24yTXEwckVDQktkR2pzdGQxcVdPZDIyb2pwekNpdlRhaFE?oc=5",
+      "source": "BigGo Finance",
+      "published": "Tue, 01 Dec 2026 02:05:00 GMT",
+      "description": "Spot Gold Falls Below $3,600 Threshold as Rising December Fed Rate-Hike Expectations Weigh BigGo Finance",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Physical Gold or Gold Miners? 2 Ways to Play Bullion - ETF Database",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVBrYVgxdHd2aHFqdmJXVUhhTTBVaUJsYk9KTWtubFphOHdyZkxXRWlZd3ZRRVgxR0NoYUJQWkN5aXRjM1NRU2dCX0thZ3M1RkVXM1Q0dDAtb3N2X0JlZkVyR2tuaVVUNWNVejhMVXFDb3JDUXlhUklhQ3RFNkNqTXAxZnBLd2ZvbHlTbUpJWFJKdUR5U1J1NA?oc=5",
+      "source": "ETF Database",
+      "published": "Mon, 30 Nov 2026 23:14:49 GMT",
+      "description": "Physical Gold or Gold Miners? 2 Ways to Play Bullion ETF Database",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qMDZLckFLejV3TTF3N1ViU0pkY2RuaEFzcUJFdVFLZkh5UzVvNUlSUU5EbVJFT2V4SS1VX1Z2cWpwWUViSVlYS29lUUtJRTRrTHRtRmNXTnU?oc=5",
+      "source": "Cryptonews.net",
+      "published": "Mon, 30 Nov 2026 22:58:21 GMT",
+      "description": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? Cryptonews.net",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold futures finish third straight down month, but bulls still see long-term favorable factors - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHZIMy10LXRLWEJDRTJsQm5nVW4yS2N5b2RxbWhoV3E5Q1lhcjhwc1E3dzNyQzlwak13WUhQX25jRVZ3VDBnVEw3UUh6ZHNpaHBNcnFxck9BMUY1TDV3RGd3bUVOODZjZTdsZmJRSEJhd2VsOU1UNjd5UmFDU3o0RGVsVTctSHVkU3VsSFRTQ2hVaXNNMklyQ21CZTFWNWw1Wnh0ZGFsejhrN3NxdmtnbEVoVlFyeGxZb2JfNXZ5eVR2WlpMYVlaaDNCYw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 30 Nov 2026 22:30:04 GMT",
+      "description": "Gold futures finish third straight down month, but bulls still see long-term favorable factors Seeking Alpha",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Weekly forex forecast: EUR/USD, XAU/USD, GBP/USD, USD/JPY, Bitcoin & more [Video] - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkZ3ZVBQZXlVc2ExcUpEeEpZUWt2M2ZNTlNRTTAxaHZrMF9RNVBOQVBXcTlfOFV6ZnhQRVo0OWQzalZZbmdEUDJ6cnAwMGJmQm8xN1BldHAxelJFMmRJYWdUSDhNYUJTOVc4dUZzTG9SZXR0Q2xXWVJtc25BcXBlQVFzdExzaHBHbDQ4WWdGb1lrQU03aVVhbnpKd2dOY2w5NjFrR3VzaXF3WmdKclJjUFFwby1CYW9mS2VZ?oc=5",
+      "source": "FXStreet",
+      "published": "Mon, 30 Nov 2026 19:50:54 GMT",
+      "description": "Weekly forex forecast: EUR/USD, XAU/USD, GBP/USD, USD/JPY, Bitcoin & more [Video] FXStreet",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - CoinGape",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZTbTAzVm1WdGJ6V3dEZ3VIamdRb2F3d2d3eHFnZ0h5cWNqVzZKdktJQmc3SG9PaUVvTVpOTG16cVRpNllhNXJNWHZieFRrbmlHSHFCSGVFajdQNC01S1ZKYl8wRVdHcnFUZ3RoLXJNZjRTVWZraEdGaGdVMDFtNWZncm5lUTZaVE1Qb05nSnlUdXNTdXJKbUZZMlVpQQ?oc=5",
+      "source": "CoinGape",
+      "published": "Mon, 30 Nov 2026 18:42:03 GMT",
+      "description": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? CoinGape",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -1866,7 +1947,7 @@
       "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends - BullionVault",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk1KYy1nbHVKOEpjSEctWktmelBpV0dhLWpfSlNQZjVPQ29nZm9FajJJNWthRnI3WGpIR01tRURRNkJKVGNqSTRTVmEyd0x4c1JZTHl6M2ItVnkyWTltLVM1XzR4cEwxMmhyM0Uxd1F3OUlabHlpekIwSVVxeGh1bk1CMVRQQ1dk?oc=5",
       "source": "BullionVault",
-      "published": "Mon, 30 Nov 2026 14:15:00 GMT",
+      "published": "Mon, 30 Nov 2026 14:16:56 GMT",
       "description": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends BullionVault",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
@@ -1881,15 +1962,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold falls Rs 800 to Rs 1.29 lakh per 10 gram as stronger rupee drags bullion - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlk0VkdYTElfYUloTmEyRnJXblNTU1JibEIzVGdFdWVIUTY4TmItRW5BTWtNUWVvNFA1VGJFWXJkNHRvV0dydFRQdkE1cS1SMDY0YlpRQmZlSFFvbEd0ZWJzcjFVaHpYREIwT2tMT2hQMFhTX3NzQjJYcmtOejJaU3ZfRWp6dVBrRFNQVGdRU2FoNWsydFE1OWx6NDQ0cXRYX2gwOXdTaXlzOS11REJOVm45NlY4UnBmbjRQQU5sYw?oc=5",
-      "source": "Deccan Herald",
-      "published": "Mon, 30 Nov 2026 13:33:47 GMT",
-      "description": "Gold falls Rs 800 to Rs 1.29 lakh per 10 gram as stronger rupee drags bullion Deccan Herald",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Weekly Markets Monitor: Dollar done…for now? - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFQ3WldwWXRWZmpZTEJ2WU5mWkxQUC1wNVF1ckk2akN2d0xiV3FGS19xYkFJWC1LSWJ3MnBSMUlqME4yNEJYVzhKR0l4d05jQXJLeE9zdUlGVU1yZU5xQXM1YmxzQXh0WTQ5RlJNdmZERDQwRlBvRU9sTUFHTnBzaFRyOGlDVGJ3RmdPRDJmeFR4NWM?oc=5",
       "source": "World Gold Council",
@@ -1899,38 +1971,11 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-      "source": "Kotak Neo",
-      "published": "Mon, 30 Nov 2026 13:14:38 GMT",
-      "description": "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices Kotak Neo",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold forecast: XAU/USD remains in bearish trend despite bounce - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWw2NFZfSWdWRm5Sb3kyQTB6cnB4MFFoWlozX21hU2tiZ0pNVktabTJZOG5NclFscGxvMDhXM2VFRmRjdHc5UjBrbTZPUWs2TnNPY3ZTSHZodjExcjFiY2E2OUNOZGJxaFZEUGpZZUxJQ3JFVEhmX3BrODhqRXZDazhaMS1lVVl0TWJhVzJUZ2JjOFRWVDZ3WGJyLW1XZnZvQkp5QktpVWHSAbQBQVVfeXFMUHBuYi1Wa1J0M1VvNGxaZkg3SFJlWFFWTm5aTks1aFg1MzA4UWVUOHVSUkhDRDNaMXdfQ3MtQnQ5N2lOWkZnTUtvT3RuMEFEd3hYOWczVFVYVlR5T3RNVFAzZG5fSWUxS3dQNjBCRFRtYTgtRU1uemtMQzBMRkRuLVpRakFXMWRPQmxLVUFWbTZET3h3b1JFdzVnSW9renJZaUNCSUVSVmtiNTJYcjJhWXRMM2VH?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkh0UDhGbTVUVERMSmE0ZkI2am1Vb3hTVU9ueF9vdmV5bHQxdWdLa0llQUpULTZ5dWREZk5nMVQ4SHlOZExUbFlJQXlvZFpTUFhxeXdDSlR2cXQ2U3NyWHVmeFQ2LVlkcm85QngxM0RMbVJZRE1BSWxVVEhIRVVtaGpUMDZRZnpmSWU2enRTQVhPc2xzOGI4QnE2R0x6dDRQalJQZEZkakk1WnJN0gG4AUFVX3lxTE02bkNGM28xUWJxQU9jLXVlbXhCZE1PZ1FnbEtoekc5X2ZvRDBNNS13cEFMY1h2dXd6bklTMEZGcEtGU3BoeWRDeFpfMEVnX0EybkVvUjg1djlCS0dtVmo5UW1SeWZzUHotd3ZkTlZBTUtRTWhnZHlSY0x2ZjhzanEtVE1DMTdzYVM1R3RoWFJ5QnhreHFWRHVORnlvdzNhZUhfYi1ySW40UjhjQ1Qzbjdsb2tRcFA4T1k?oc=5",
       "source": "FOREX.com",
-      "published": "Mon, 30 Nov 2026 12:20:34 GMT",
+      "published": "Mon, 30 Nov 2026 13:07:47 GMT",
       "description": "Gold forecast: XAU/USD remains in bearish trend despite bounce FOREX.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Futures End Lower On Uncertainty Ahead Of US Economic Data - BernamaBiz",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RWF9aLVZQXzhRU3ljeWN0Zjc0cUgwMThYSHhOYVNaSHJaeXNiSC1xY1QxLU83N2J3VXhkOW9WUzZLZGc5MGJvblpmdFl0bUhJTG5abXJJc0J3dw?oc=5",
-      "source": "BernamaBiz",
-      "published": "Mon, 30 Nov 2026 12:10:35 GMT",
-      "description": "Gold Futures End Lower On Uncertainty Ahead Of US Economic Data BernamaBiz",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold market: Bright outlook, but slow recovery. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakhMUGdmcFlOSFFycjN6UURBNExaN2Q0UGVLeXZpeXF1X1J2Ry1wYjc1VWVkcXFEX0ZYamJjSDhRWU5KZjVic2xaNnlEdzZPU0pVa2U4WE9VRER2S2VURFJmWVNYMHNib0lQM1NHQnJqR0NWZXAzTHRiOXJKblVNcVhyQQ?oc=5",
-      "source": "Vietnam.vn",
-      "published": "Mon, 30 Nov 2026 12:00:44 GMT",
-      "description": "Gold market: Bright outlook, but slow recovery. Vietnam.vn",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -1944,74 +1989,20 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Tests $3,700: Will the US Dollar Dominate or Can XAU/USD Regain Its Shine? - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0IyT3RMcTEyb0NyRzlaUW93bnlOblZKdFlPbHZkMkxYSVB3ZkZuRHZxWHI0SGctdHBmMTZRX3d5c1RhQWVsOXFMS1N3UVQ1YmZDSmR4STVzMFNVTW1NaW1CeG05WlZBREhDVmJNRF85RFlleVJiM0hnZ09ncmkzYkhFS1lpQnZzVHkxSXRsZkQ1Zld5NV92VUNReXZOdV9wTzJZUEpDVjR5UHh5RElKWGRfVW1qNTNSOThv?oc=5",
-      "source": "Investing.com",
-      "published": "Mon, 30 Nov 2026 10:43:17 GMT",
-      "description": "Gold Tests $3,700: Will the US Dollar Dominate or Can XAU/USD Regain Its Shine? Investing.com",
+      "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUxNY3Utc2N0Z1NaSnUzM2Z1czRkSkRiM29KT1RHSHE5WHE2UmZOa1YzUUdTRkhWc1dKUXdGbE5lR21PbUFSX2tQcWJ3QzMxWm15ZUpvSmdKNDhFYk04aU5ZMU42WXd1QnoyZDBmMmVncUtnSzN2VlVyQmktcTJHam5mYU5lZEFIQmZtT1RVTXpOUFpwdWN2SVIyM0NXb0k1YnpBdm13?oc=5",
+      "source": "Mining.com",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "description": "Gold price heads for third monthly drop on higher dollar and rate-hike bets Mining.com",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold prices dip - VnExpress International",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xQ05SYXRacURlU3VJQUg1ZjZZX1lEbGp1SEE1TkY4YUZLeXdpVVpCVmlQaTVYMEpQemdONlU5QTAxODdmNHhPYjVWZkdFdkxpUXdNNmpUemtBT0MwZW9SVGNscUNjb2pjMkxIN2o5d0pWUTFtMl9yQW1XYy1WTGM?oc=5",
-      "source": "VnExpress International",
-      "published": "Mon, 30 Nov 2026 10:13:47 GMT",
-      "description": "Gold prices dip VnExpress International",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold price trades flat as consolidation continues near key levels - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQXR5VWJzTFFrSWtkYkpVT1pSX255ODhBMGxhSVJYempSYmJzNVBVTFRPZnlvdTlXb1ZnM2VqaHU0RE00R0Ixc2RTZmY3V1BEVzlwTzZUQ2h3N2dEMnBIY3BZUVVRT0o5VHlJckVvU3ZVcmx5OU9sOEtoY0gtWllENkNfbjdiYkpjZ2pwN1hnX1pXM2M?oc=5",
-      "source": "Traders Union",
-      "published": "Mon, 30 Nov 2026 09:07:27 GMT",
-      "description": "Gold price trades flat as consolidation continues near key levels Traders Union",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "XAU/USD – Rebounding off 0.382 support Arc towards the 0.5 Arc at 3,740 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlllckwzV2Q5TjR0RFNnUnowRjhUVXl2SS1jSjFtckxzeVRsVnl0YmFqVlBILWhMWWhYNE93NEhDV3loa05QNWpMSWFCWWxDcENaeG5JWDVsdk1XaTU5elRaTHdqQVdCSGFJX01DYU9qb3VoSjhYV3FBVzV5WlhVUVV2dzBheW02MHVMWjd1WVdUV0lVY2lzVENKZnlldncyQW5SYkRwQUZlWkxPbWZUQTRQUkk?oc=5",
-      "source": "FXStreet",
-      "published": "Mon, 30 Nov 2026 08:24:36 GMT",
-      "description": "XAU/USD – Rebounding off 0.382 support Arc towards the 0.5 Arc at 3,740 FXStreet",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms - StoneX",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQi1ZUDktOERjTlZsUmVNNW0yQ0VFM3NIZDVwX09YNFZuUXctS0xFMGxKR2tRMjFQaWhNTTBVeEs1YV95UHc0SGZBS01aSG5pVDJyZHhhNE5RUVJXYjlpVXlLREZENmhFX2dEVWhQdF9fV09adDdHYWlMelN0ZzhjeFdSeXJhckhiSmpUZ05aVC1YRjhsanpkeVY1Q042eVNCXzB4WG1tbUx2TkZjcVpyWXVnbnpiWG5IbGNyN1lBSmwySTN0Y1E?oc=5",
-      "source": "StoneX",
-      "published": "Mon, 30 Nov 2026 08:18:38 GMT",
-      "description": "Gold weekly outlook: XAU/USD finally finds support but overhead resistance looms StoneX",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "India Gold price today: FXStreet data show Gold moving higher - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUlaUThNRXhPbDc2WVBYODhlOHdMTG5sdjBNcV9INDN4eGpITXFGbmNvcEhQbVIzZ3pWc1kwUlVJQ2VURVEtVDdxbFQzcHEyZTc1UlZoQzUtQTRESzRjZVc4Mk81TEU2OGZsdkQxejRpdExwa0FpMGhrNmp6ck84bUpfblE4VkFEMXppME1aTEQwRHNVLWJpVEVDaTNabVpZeE1MR2lOZWVCX3kyMTBCRlVhQnBnR2ZaOFliZnhLNFR0TGlFN2c?oc=5",
-      "source": "www.tmgm.com",
-      "published": "Mon, 30 Nov 2026 08:07:32 GMT",
-      "description": "India Gold price today: FXStreet data show Gold moving higher www.tmgm.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Can Endeavour Mining's Shareholder Return Programme Hold Up if the Gold Market Cools? - kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUXpObWxMWmNvZnlJU1ZuX1Q4TDZ0anQ3WDVWQ0tyUTBaeHBrVjZONEtTY213LUFKbUpUUWZaZjQ5c3U1N01seWQzbFFhZGNieUNHME54eTQzeFBwVGg5VjBZRVd5RXZNVUtSa1pOV2xTeURLODRkMl80eFJzNWptSGh5aTFib3ZpSktRVjRmU1luRHBFZUFmVWY1dlZTRDZIYS1rbVRWWmdrdDlUMzVkQ0ptWmF3T25kZ0NIZTd2aHg?oc=5",
-      "source": "kalkine.ca",
-      "published": "Mon, 30 Nov 2026 07:57:00 GMT",
-      "description": "Can Endeavour Mining's Shareholder Return Programme Hold Up if the Gold Market Cools? kalkine.ca",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Price Today: Gold rises to ₹1.27 Lakh, Silver 1.39% - India Infoline",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGN0U0RXMExudzlxNWozRlQ0OFpqdzg3ZTZrRFBncTlPcDQwZ1dhYjZaVG16dmFkYkZfZmVtT0s3NG5DamdnQ1RGUXd1Vl8zc2J1Z1RVek1iQWxrU09RNU5oV2xVTTg3a0lZaHRmeno4bjJEYl90UGllcDdXU0JCSXZMdHBYZVlEYkdhRjhpT1JDR0V4akl3?oc=5",
-      "source": "India Infoline",
-      "published": "Mon, 30 Nov 2026 06:28:22 GMT",
-      "description": "Gold Price Today: Gold rises to ₹1.27 Lakh, Silver 1.39% India Infoline",
+      "title": "Gold futures rise to Rs 1.25 lakh/10 gm on firm spot demand - Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWpqWE84ZkxYMmFfTmtvUGxkaHdsaE9TV0pubFlabFpHVTBFMVN2OVpRQ21xMDdFSThlWUQtZjBKYkVLRWNNZDZkYlFiZVdiNmczQnF0WjJTdk9ZSUxjQ3dXSF9YWmRNOUZuZ1NrTUpoX1BuVzk1ZkVPNTNpMGQzMVVlMXF5YWJ4WExUdGlyOUVuU1E3N2plMdIBnAFBVV95cUxPeEdxdWthLU1vRkNwdWtLOTQ3bFk3ZU5Rd1F3UDdJeWhPd0R3Uk1BRmpZRG4yLXk3THVrMDBXR2Y5TVRMY3YtaFVQSklFMHlxc2R4VmJMNFdQRTRNV180bThZSVhNdTJ0dy1aUU5mV1FsWGprU1dYaEVqcnRxeWR4d1o1NEJFekIwdFYwclh0NmQ2QzM3RWM4Y2Fidl8?oc=5",
+      "source": "Daily Excelsior",
+      "published": "Mon, 30 Nov 2026 06:17:14 GMT",
+      "description": "Gold futures rise to Rs 1.25 lakh/10 gm on firm spot demand Daily Excelsior",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2025,24 +2016,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "India Gold price today: FXStreet data shows Gold prices rising - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdVE0Wms4NFk5MWJGNDg0NzlLWGdwcHd1ZmNUcFJsNVRCODdwWnJ0LUJ1LXZLUlpBOWRnWDJ2SmpSZXNZaVhpYzhqNV9YRmhZaXh0TWczZldNdW92Sk9yb0lNTTlrOXB0WFBpNVVSZ1JxV3EtQzJWR1FOeUVoTzdld2lHdFVpVzBTTFlWVDJtNE9zRWt1R0ExSE1rMy1NQXBwM0dTVFZiUkRFWnJvR2lPWlFKQmtsT2FqdzBGZnlrb1Y0VEQyTWlybw?oc=5",
-      "source": "www.tmgm.com",
-      "published": "Mon, 30 Nov 2026 06:12:33 GMT",
-      "description": "India Gold price today: FXStreet data shows Gold prices rising www.tmgm.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold price: Early signs of a reversal after the Black Friday sell-off - Shanghai Metals Market",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNmVYdkF6aVlhRHczNmVFM25QdWh2N0ttZUg1VnVqNnhCT2tJWTFSZ21HNlU4UWlHVVhHaEVnQVJvb2FmS3BqVlFpYmdLS2hOYi1kZFFDNlUyQlR6Q1JlWHhra2Uyaks1anI1d00yVWZJSFVuQnRaaFlQcFhMMUZ4RGRoUTItX1VEbzY2UlJrS3J2NG1WclZ3d1lta0JuZXJzNHMwRVBtRmR3Y1RfWnFIZzNlNHEyV2VZLVg3UkdSMTBiZ293ZlhWQWhCT3Q1TmUtRHZCQzQ3YV90Q0E?oc=5",
-      "source": "Shanghai Metals Market",
-      "published": "Mon, 30 Nov 2026 05:40:00 GMT",
-      "description": "Gold price: Early signs of a reversal after the Black Friday sell-off Shanghai Metals Market",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5",
       "source": "Startup Fortune",
@@ -2052,29 +2025,11 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold price outlook: Gold tests $3,690 resistance after recovery from 15-month low; what should investors watch next? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeEg1WXJJOS1Xc283RzZid0V1TnV4eXZudm1OeGRhYWYycGJ2LXRHTzQzU3dkYWhOVW42SnlINDdZX3JwWHRvVTRMSkVUdjl6ZjlkX3J6cjczQ0ZSTGJOQlFnVm81MFotcUhMYWtJZ0JfbXVUOGhveHNqMzg4eGdncDFyVzAzSWs5b0g3dm9wcWFFSjdmUzlfN1pmWWZDOV9NeC0wOHBfS1lhclJ5Q19ONmFtZVM3eUZ3Sjd0RVZRLWxTVmhwVm1jeTdqcUlJc3EwSXJlOTZFZ3VyZDU3RlFxMGdqT29KUzFwaWJ1UGIzTmpSaVJsTl9nZzBIRE5yZlpIOGRPYnhVOVZqX0Rv0gGSAkFVX3lxTFBDVy1fTkFpeEpjNUozREhETW55d0xyUWVzcjlzbXd0emtwbG5CN1ZETmxnUFBaMEVxcjAzclZEejNwTU1QcFFDb0txenJnZ2NJT3ZwcW5wU0ZTeERiaDNIVUxXd3Z6a2lHNnpOX2RzN3N2MWM2QXBWN3hybmdYdnY3c3EwNlc0U2xQUDV2WUU3aWRUTm1VSDJXN2c4QXM4cTFqLTFDN2gwdThQNGZIdVYxbmNzR01hdmJ5aWlpT1o1dUdMbG9xdWpFVDhmeUpVODFjUllHeWRvVmY3ak9KY1hEMzVaWkRTaWd4NVRPXy1xQnAtc1hoN1Q0Wk40aUtkVllLVWpOWXZTTFdJNlBpdXJjMUE?oc=5",
-      "source": "Livemint",
-      "published": "Mon, 30 Nov 2026 05:19:42 GMT",
-      "description": "Gold price outlook: Gold tests $3,690 resistance after recovery from 15-month low; what should investors watch next? Livemint",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold price in India: Rates on November 30 - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmxnYl9mbnVSRkJESVpnX0RFNExwWXZpX3ZacVl3RTgxY2RFeGZhZXVPVWllWWcydjdPNC1oNDJ5Y0tkRXBHUWZCbWVHeEV0TE1vX29yUjA4amdNQTlGR0tSQ1FBM3dzeVFET1hEZXdtNDZTcGtsRy0zREZUeEpYRDNOLTdINjlBc0tBUlhGTEs4eUZydElOczBCWEg3cE5IZG9uQzdR?oc=5",
       "source": "FXStreet",
       "published": "Mon, 30 Nov 2026 04:35:03 GMT",
       "description": "Gold price in India: Rates on November 30 FXStreet",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "International Gold Price Breaches $3,700 an Ounce Intraday; Lao Feng Xiang, Chow Tai Fook Jewelry Prices Return Above 1,100 Yuan per Gram - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMWVYZWNmUnFRaS1YaEcyN21UdFJNRjRwMnVMalk2dHp4eVlBbmk5OWNqZmxYTHI0bWNoRDRnRFB4Z2FUN0E2cnJiXzI0RkNrVnpxdC05MVVta2M3Ml9YRHgwUlVrWjBlSElSam1SOXRWTmtobVE?oc=5",
-      "source": "BigGo Finance",
-      "published": "Mon, 30 Nov 2026 04:35:00 GMT",
-      "description": "International Gold Price Breaches $3,700 an Ounce Intraday; Lao Feng Xiang, Chow Tai Fook Jewelry Prices Return Above 1,100 Yuan per Gram BigGo Finance",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2115,24 +2070,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "China Has Announced the Discovery of Huge Gold Reserves: What Is This Discovery Really? - www.unian.info",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWd3Zmxnb1pjYTlNOTFRMGZvZVRVbVc4SWVqbFJQSnZsczd0bld5TDRFb2ZKU1F2QlJ4M2dqbWtSSUF6anB5YkxjQ0dNYnNBSi1pdkhYcHRRWWl4NVFDTUVtTVdoM1V3SEpTenE2OGh6c01OZ3FMWFcxX0prWW1WbWxrbF8zRlFHRkxrUWYzc2NOOEVoajlITl85SnRBSEVF?oc=5",
-      "source": "www.unian.info",
-      "published": "Sun, 29 Nov 2026 18:35:00 GMT",
-      "description": "China Has Announced the Discovery of Huge Gold Reserves: What Is This Discovery Really? www.unian.info",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5",
-      "source": "The Times of India",
-      "published": "Sun, 29 Nov 2026 17:35:00 GMT",
-      "description": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week The Times of India",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5",
       "source": "Benzinga",
@@ -2142,11 +2079,20 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks - The New York Times",
+      "title": "Gold Price Today: Spot Gold Hits $3,672 - Markets.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOW5KNnJUM1JMejI2dHV6Si00VkFRalIwbVFZa3lXUXVKUkw5WUs0ZWJub1BMdENTZGVmZDdpdWIwQ2oyZWZ0ME5rQUwyMEZseXpWVFQtejFEa2FjMTZENEtSWm9XUkt6MlJEdkkzQQ?oc=5",
+      "source": "Markets.com",
+      "published": "Sun, 29 Nov 2026 16:03:00 GMT",
+      "description": "Gold Price Today: Spot Gold Hits $3,672 Markets.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Boom Is Fueling Deadly Disease Outbreaks - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5",
       "source": "The New York Times",
       "published": "Sun, 29 Nov 2026 10:00:49 GMT",
-      "description": "Record Gold Prices Are Fueling Deadly Disease Outbreaks The New York Times",
+      "description": "Gold Price Boom Is Fueling Deadly Disease Outbreaks The New York Times",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2169,6 +2115,15 @@
       "classification": "Direct Gold Market News"
     },
     {
+      "title": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxON3ZBUU5CZEw5c2hucmRObmZkay1qcVBWVnhrNGpudW9uMm5xZHpHWHc0OHUtcWt2d2swWV9hbjNzWGJaWEtfWTFmN1NtYnNocV9pQ2ZlMUZiZEkyTE45Z3JCbWZaY0JSanVfbmg4NWVsVVBUdmVFRUlSbDR2OGQ1eGlzcHJvZ0JwdWRqYUIzQkRHU0lYR01VM3ZMQ2VwY1lUVEJTck8xVWR1OV9ib3lva0FjRUVPYm5tdHd0ZmhzVDV2bUQxb0hOT0hGWXlBWU4tQmM0WWxxX3ZkLXd2cnZDSFpPeFlxcC1FYnNPYXZMY2hOY2dRaW16T1RIaXNmNGF5SDJkbGpXaTBycnZFS2EyY0h30gGXAkFVX3lxTE1DalZCWkhacnIxMWhGQkFYSUJNc2JreHZSZVk3VkpIS3dDbDVjLU9sMmtKVjB3b2FNQTZTZ3dWc3l1cWdiZWN6MW9jTkF3OVhoZnprZ2pBdVYtQUt0YzhkMTVPbkVRVVQ1ZzBTS2FEUnIwWXRTNzJMMkUxTXJDS25Tb0x1THpUbkNwY05McWdMY0tHTUtPc0VJcnFBcEl5Z2d2aDRwcjk4ZE8wZ0hLT3BJWU5nYTZsSEZiZURDWEhuWEhhTWRsVGw5SGFmMGx0eFp2Z1BWeUppSHZCU1BjR0RDZFJjLWxHVjRDOUNqcm5tTmRGQkQ4MGRQclVLZE5yRERYRTZDVVN2ZEVaN3Q3Q3NqQ2hWX1lpbw?oc=5",
+      "source": "Livemint",
+      "published": "Sat, 28 Nov 2026 09:02:25 GMT",
+      "description": "Gold ETF vs Nifty 50 ETF: Which investment has delivered higher returns over 1, 3, 5 years? Check top-performing schemes Livemint",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
       "title": "Gold and Silver Surge Overnight: Gold Back Above $3,650 as World Gold Council Offers New Allocation Guidance - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0aHB2R05IVDF5b0pzek5DdE5SMGFxLS1wVmY3TnlPc2VjSTBhazJSdHllOW41LTlRZWR2THc2eVZRU1NNZlA2Y2I3Z29walNjS2tlLVZHV2tJUGFVc29WTWR0c04wXy1XOUJEYTI5Q05kM0o1Vnc?oc=5",
       "source": "BigGo Finance",
@@ -2178,22 +2133,13 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Targets $3,900 Resistance - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHE5dEtNU25OMlpDMEpDMVVHMHZoVXVvU2UtWnZjMHoxSURZYW1GSGFxOWhSeHQzY2VNdzQ4ZGVpNng1bldFdjdZcS1VajVnUFdaaTFicGFqbHg3eUwyeDZFbnlfMC10QjRhSzBoRHZDNG1hMVNzeURCYVZfUktCNUdSd3ppakVlLWEtZm8yQUtwOHNwcTdHVWVUb2dXZnBGWlVnY1R5SEpEQkRydkI2bmFtb3M0RDhVdWwxR01R?oc=5",
-      "source": "FXEmpire",
-      "published": "Sat, 28 Nov 2026 06:01:00 GMT",
-      "description": "Gold (XAU/USD) Price Forecast: Bullish Reversal Targets $3,900 Resistance FXEmpire",
+      "title": "Silver jumps 5% and gold gains 2.4% as metals rebound from 15-month low - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3VFY3lXRXFyTmQ1My1Tem1SUEtYdjZnaW8tM015STZhMWZHNkYwU2pyMTNkMGdLNWNBdDdkUUVCMTY3SmpFUS1KX1ZwNjlUQjJIX1R1NnZkOWpPUDU0d29KQ1c1WGJQZnk3cU9PVTlWVEhnZE5Na1RlT3FManBTcllkT255QVdZNUo2d2lxSF95Nlk?oc=5",
+      "source": "MLQ.ai",
+      "published": "Sat, 28 Nov 2026 05:05:32 GMT",
+      "description": "Silver jumps 5% and gold gains 2.4% as metals rebound from 15-month low MLQ.ai",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold demand revives in India, China as price slide sparks bargain buying - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzk5NE5jcTBya25yZVJlaHcxak9xQVhIWDhyaVJkNmVWREI5amlIT3FlR2tSSGlSTmlrZE1teFc1UnNhWEFraUFURW1YMG5kM2xQLS1mZzBkZUZpQ2N2YXhJa2VYa0pyMjRLWi1tYzRCWWpsdkxDMHU1SG52QkJhY1VmajFfODltaklFZWFHWjJ5T3BUWUlqZlhBc0RZcXp2?oc=5",
-      "source": "Mining.com",
-      "published": "Sat, 28 Nov 2026 00:13:01 GMT",
-      "description": "Gold demand revives in India, China as price slide sparks bargain buying Mining.com",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
     },
     {
       "title": "Gold price pares gains as Fed hike risks linger, eyes first weekly rise in three weeks - Mining.com",
@@ -2201,6 +2147,15 @@
       "source": "Mining.com",
       "published": "Fri, 27 Nov 2026 23:42:50 GMT",
       "description": "Gold price pares gains as Fed hike risks linger, eyes first weekly rise in three weeks Mining.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Price Today: Gold Rises 2.42% on November 27, 2026 - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2lCRFlOSHY2TG43WmpHMmFfTWxhSDVmTGc2ejVOQzhSbWRGeWxQNGU3QjFWMGMyQnJKQWFzdFBQdXU5Q0xKNWYtTFFGZUxwQ2YzVTAzQmNjTmhKRU5yYUwxMnFDTjNyVWdWbHI0Vm9aM18wcWpGOExnR3Z3RktTejJPb1BfWEhaTHlvS3dBRHVlNFl6SDc3eWM4eWdCVHFmQlJN?oc=5",
+      "source": "USA Today",
+      "published": "Fri, 27 Nov 2026 21:04:00 GMT",
+      "description": "Gold Price Today: Gold Rises 2.42% on November 27, 2026 USA Today",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2232,40 +2187,13 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
-      "source": "FXEmpire",
-      "published": "Fri, 27 Nov 2026 14:47:34 GMT",
-      "description": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound FXEmpire",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "E-mini Gold Futures,Jun-2028 (QOM28.CMX) futures chain - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDWnJlVmxnTGZlOWxVU3RBU21NcUpIOTJJOTczMndYLVlFSmplSGpnMkthZTcyaWNxV3BKRTFlWERSZ1RONW9PSmZ4M1FnV05XVVlRLUtmdndrRkVBblpWUlg4dw?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "Fri, 27 Nov 2026 14:41:19 GMT",
-      "description": "E-mini Gold Futures,Jun-2028 (QOM28.CMX) futures chain Yahoo Finance UK",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Price Today: November 27, 2026 - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zX1NXTllPckpxeXBCVHlJc0I2dDBaRVRVdllsN19XQUhXYjBxWkx5TjNlVGF4NWx2RDFkSzA0V2FocXh4Z2lrUHMzZkV3a3ZnVXMwZjhZdU9LLWVQX3RyNVVn?oc=5",
-      "source": "Forbes",
-      "published": "Fri, 27 Nov 2026 12:58:00 GMT",
-      "description": "Gold Price Today: November 27, 2026 Forbes",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Futures End Higher, In Line With COMEX Gains - BernamaBiz",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KTEd3YmtOT0FzOFNDX1pqN3p0LTBhTjBqZloycVBnWV8yZjJpQ3hHS0tyNGdVbFlkVk05OHl5UHpLMTNUUVFLcjA1Q2lNUkpyb0FLWmF0dVVLZw?oc=5",
-      "source": "BernamaBiz",
-      "published": "Fri, 27 Nov 2026 12:44:44 GMT",
-      "description": "Gold Futures End Higher, In Line With COMEX Gains BernamaBiz",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
+      "title": "Gold demand revives in India, China as price slide sparks bargain buying - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzk5NE5jcTBya25yZVJlaHcxak9xQVhIWDhyaVJkNmVWREI5amlIT3FlR2tSSGlSTmlrZE1teFc1UnNhWEFraUFURW1YMG5kM2xQLS1mZzBkZUZpQ2N2YXhJa2VYa0pyMjRLWi1tYzRCWWpsdkxDMHU1SG52QkJhY1VmajFfODltaklFZWFHWjJ5T3BUWUlqZlhBc0RZcXp2?oc=5",
+      "source": "Mining.com",
+      "published": "Fri, 27 Nov 2026 15:09:37 GMT",
+      "description": "Gold demand revives in India, China as price slide sparks bargain buying Mining.com",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
     },
     {
       "title": "Gold Retreats More Than 38% From $5,598 Peak as World Gold Council Sets 5%-28% Allocation Range - BigGo Finance",
@@ -2295,15 +2223,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Central Banks Bought More Gold in the First Nine Months of 2026 - EBC Financial Group",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWZibDE0RW8taVpaRUFoRTZjUDdoRDR3U2JrZHJ2ZFJkZ1psRGdhZUotZGZaVy1yZHQxSXN0U3h3d0dWZ0ZpcXpOWHFNb3JoeWZucmlTRHFGd2xNRDByUkRiT3A2Mk1wSkh6aEJOSlBkQVZTUElpSTNBMXpjenZRQ0tFUnAzRjkwd0ozSEYxRjhqdUU?oc=5",
-      "source": "EBC Financial Group",
-      "published": "Fri, 27 Nov 2026 09:37:00 GMT",
-      "description": "Central Banks Bought More Gold in the First Nine Months of 2026 EBC Financial Group",
-      "category": "macro_factors",
-      "classification": "Gold-Related Economic Factors"
-    },
-    {
       "title": "Gold demand revives in India, China as price slide sparks bargain buying - The Business Times",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS25BX3J4cnVMT0kwcExHN0NzMUxSV1NRS3RhcFg0cVYyT0dDQUpGN1p1cHBucTltVnozNkVPbFpmVXpUSS1GVkNVMGIybmRTdF83dGQ0ZmZkWGpZaHoyTmxRNWFtSmxqOFp1RVg1NjBOaDdfa3NKelBQRVR5aVAwWlhRY2w5Mmd2eHNmanB4dk1JazF3UFF1VXlFWVFpYmttbzgzcFBnc0NBeVVoZjBKSWNwYTRlbVRMMGhlSnZpT0pweE55UzNzSHhOQjUzeGlI?oc=5",
       "source": "The Business Times",
@@ -2320,42 +2239,6 @@
       "description": "Gold demand revives in India, China as price slide sparks bargain buying TradingView",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold (XAU/USD) Price Forecast: Failed Breakout Leaves Bullish Reversal Unconfirmed - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3JVQnRQYTE2SEZGUTFCMHpqUGxvbTRwQnJheEJzbTRXQ25fUWxMVGdobTlodzNOaHFScmJWX2lvQWFNdXBzYktpUUhDdVdsNlpIeDhkc0MxME54MEVjYldxV2dWNFc1M1h4NHpwZDI3MVpMUE10dFlZNUl2WlB0aVpoUjhBUnZjc1Rfck9SdjZsUVpocGxiZmphclRQNWRMc3FuY2JxdnhMNTlfSV9lWk1rUFpMaDBxSG1neHdVeVdJV0hPVXBONXln?oc=5",
-      "source": "FXEmpire",
-      "published": "Fri, 27 Nov 2026 06:01:00 GMT",
-      "description": "Gold (XAU/USD) Price Forecast: Failed Breakout Leaves Bullish Reversal Unconfirmed FXEmpire",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Appendix: Methodology - World Gold Council",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1R3MUg1Q2QyQlJocnd0eFVLN2I1aVJ5ZFI1TXJicnZ0aWVaeWNUeHRsYW1Dd19ZbkgwNUVrZ2d4NXZRaHJndkxraXRrOUZQTFBzOUZGN1pUb0RMYW9WaGh0UXFMcUxhQUZjZURfX0Z2SkdkVUhuYnVCMjZMS0lsYWdTUW1keUxwWFB6ZmtWakdHaWViTWN6eEZiLWxkM2dPODZnNVBSU1d5c0laRzh1Mndwb2pZc2xN?oc=5",
-      "source": "World Gold Council",
-      "published": "Fri, 27 Nov 2026 05:03:52 GMT",
-      "description": "Appendix: Methodology World Gold Council",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "What the findings suggest for industry participants - World Gold Council",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3A1TzVtOUFKZFNVTlFfZVpKNE54MlNBWG53clhwYy0yS0ZLQzgycmVvUktwME90QmVGblBHUW1PUU02cnBlbjIydk1sc1RpR201bl9pXzZXVGh1VHpUcW55WkQxbU1Ub2l1UDlZd3VoUVhNNmRVblJ4Y0Q2Mk11UHl5QmhEM2xPczVIQU5kc3NtVnJxOGp6TUJ0aGppMVoyT0QzMjVYc1JwNmdqS3RManZ6OVpTdzky?oc=5",
-      "source": "World Gold Council",
-      "published": "Fri, 27 Nov 2026 03:49:58 GMT",
-      "description": "What the findings suggest for industry participants World Gold Council",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold Price Forecast: XAU/USD eyes weekly gain after hitting 15-month lows - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGNmNnU5UXhtOGNEMUxoOW9MbnV3dlBTMVZqUGRsTUdJMElMTWxNOENLSW94TTlUVGJIRUhHT2pYOUJKOENtcXNzMXNzNEFfV1FUbjQ4ckJnLW5iUkRvUVgyMkg3VVVWVFYzR0dyYnhQWTM2Ym9mTVRhNEc5NVlScV81b2xVVmoycjd2MHoyV3JpcF9wb3N0ak9vQXh1cWlLQy1yal9rSy12Rmd6cmMzclpfRXJCbVZuZXhn?oc=5",
-      "source": "FXStreet",
-      "published": "Fri, 27 Nov 2026 03:48:04 GMT",
-      "description": "Gold Price Forecast: XAU/USD eyes weekly gain after hitting 15-month lows FXStreet",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "World Gold Council: Chinese Investors Can Adopt a Two-Tier Gold Allocation Strategy - TradingView",
@@ -2385,20 +2268,11 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold Futures End Higher, Track COMEX Gains - BernamaBiz",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uRmJwWVRFcEtMUXFXRHNKVmlLSlEtbThsQnZwYUt2RzhIQ1IxbFcxNzVvVmdiVUtBbDd3Wm1jUkxKTmZBU3dDS3Z3amhlbnlVQk1ZRllWNVhWUQ?oc=5",
-      "source": "BernamaBiz",
-      "published": "Thu, 26 Nov 2026 12:46:18 GMT",
-      "description": "Gold Futures End Higher, Track COMEX Gains BernamaBiz",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Gold Price Forecast: Lower Yields Fuel Rebound Despite Fed Hike Bets - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlBUYWVDNmx4RVZ4X2JpNHlocy03NmI3YVIxQkhUWkphRG0yTVZNc19nVk4wS3JzUGpDNUhoMVV6LUp5Zk9sRlFFYUxhd3FNbm1xZWJIaW52NV9TTW04YmE3YVNoVk83OWlCMW95cnFYNWZ0OTNPb1Z1bGVmSW1nUnlqNGVQeFB5MjBIa1A4RTdaOVZxY2JUQjVLR2llSnRhRGZoZ0JYTnE2a0V2V1hwR2toX20yY0VYa0E?oc=5",
-      "source": "FXEmpire",
-      "published": "Thu, 26 Nov 2026 11:51:44 GMT",
-      "description": "Gold Price Forecast: Lower Yields Fuel Rebound Despite Fed Hike Bets FXEmpire",
+      "title": "How Currency Hedging Isolates Spot Gold in the Global X Gold Bullion (AUD Hedged) ETF (ASX:GHLD)? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVF1WVZmZEpYaTRNX2QxWk9GOWkzT2I3QjBtQjlROWtKd1pNMTJ3TllMNFNDM3A2cUU1bGc4aFpBTFY3UXYzOWhJdVJ1a1ZZNHBVRVRibXRJcGlYYjFQMzFlQWQwcU12NXNQRXRISnRHRGxVZ0JYNVhxU0pmMHdVVUxaaXREZU1qLVlhWU53NVMyZmN5eHJSalpEY0FMWTVIZ3NQRDM4ZkJfWXF4R0tHQVUtckthY19OYlJaV1Y5LXNIVVVlYlplM0FobGdrbGNSWjRN?oc=5",
+      "source": "Kalkine",
+      "published": "Thu, 26 Nov 2026 13:30:00 GMT",
+      "description": "How Currency Hedging Isolates Spot Gold in the Global X Gold Bullion (AUD Hedged) ETF (ASX:GHLD)? Kalkine",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2412,11 +2286,29 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "1-Ounce Gold Futures Calendar - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zTk5Fb2wzX3BJeDVtTWVnNFZQQWx3WVEzZ09VTHduTHZWWXVkNXlNcS1PN2N4Y0ZhUHh0cU53TjBHdkNSRFdXWHVRbExLUnBPZWM2dWQyWkM0ejlSOG5oM0ZNNXoyMWtPOGdYdHVXVkVPQVMtSXJEZFZB?oc=5",
-      "source": "CME Group",
-      "published": "Thu, 26 Nov 2026 10:10:26 GMT",
-      "description": "1-Ounce Gold Futures Calendar CME Group",
+      "title": "Gold ETFs: Same gold prices, why are two funds gaining while others have negative 1-year returns? Key factors to check - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUUwxLW0xakp1WnFNaFRTMDlDbXhNMmRsWnp6cHljT0tHMmpPRHRvWkJfSXJscmhrak1zbGZxRjRwSTJtMVBpeFIyVm5aTHQyNFNJOXhkNk1SeUpzVWt6V1YtSmtCZkNRbUxHM3Nzbk0wQXNpWUZ0ZkZoejZMc1FQSlY0SmtZa0twYkpYYmNaSlB0QmR1cktYMTNOUTdUbk9rOTBnSzJETFpxQ1J4NHhOeW4yM0FZSVRvcVRRYVlUYUZrNl9vcklxUE92SlVKUVR4LTZrdmRGQWRHRFBHMkw0V015bHdHLW8xZTVReVkzb0ZYYW1oNGNpOXg5OGRWQjE5aFJDX1d1QjItYVVYYmxpLdIBlgJBVV95cUxOTGJ4MEpOQXBqTGZfa2FYOF9pTUpveU4wbGJGWDN5NHhDc0hRMG9BWm9NUHoyOFFFeFEyN1dRQzJrSzNZVkZMODhuUjRaVm1VYTdyRThPZWN4TlJRTlhBUUtPZnd4VDVXZGxuN2FicDl4ZmpiUzlKa1A5dVlTOEZzeWpvWEZuanVKZklGbHg4a083TndKdW9uMkRieWhEaGl3MG9yeGRJaWRFbmhSOWttajJzVTFoTElhZ2JZUHFHTFdVbGZZSU1iN2ZLaTlUSFRqQ0FESGI4X3lQUGNEU3pDMTVWajZlb3RSbXJXcDJSMVJlWEhyTVl2dEZSbGpaaHlqMmNFVkREMnppS1p1ZjZNVWhVSHJVdw?oc=5",
+      "source": "Livemint",
+      "published": "Thu, 26 Nov 2026 10:23:53 GMT",
+      "description": "Gold ETFs: Same gold prices, why are two funds gaining while others have negative 1-year returns? Key factors to check Livemint",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Futures Face Critical Test as $3,445 Support and $3,619 Resistance Loom - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWhUUHN1VWpVTWFHLUVqZjlBV0RiS0ZZLW1CQ3VmeGlYRXFCX3FaYmhfNW1qaEhlQWthRFpHaHdMYzlHUUt4M2xFMnRlOElQV3VZaTJOQUd0cmJQUngyTVpPXy04blR0d3p6Z1pxR2tfOWdyWkV6RU1zZ1J1aEJNNTRkZXpUY0pSVFRSNFZoelgyZ2VLaHdvRnp3dl9sU2hUTHkwbnMxeE9TTHI2WUdDU2JzdkpOaXBi?oc=5",
+      "source": "Investing.com",
+      "published": "Thu, 26 Nov 2026 07:59:29 GMT",
+      "description": "Gold Futures Face Critical Test as $3,445 Support and $3,619 Resistance Loom Investing.com",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold Futures Rise to Rs 1.23 Lakh on Firm Spot Demand - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3Q5NzJSRG5GM0JpV2ZYS2g5OGcyZ0ZrZE5wVlRiSzM1N1RnajBmc293OFhBREszQ3VEaXNJTTY4T0hKdUh2NzFZSVlUbkYzaXBtTUVwSjdrcC1nOGFGOFp0bmlxdlNCamNQRkplUHV4d3owX1hrSzNKSkxwaWhrNkNtcUJOSnFpczFQMk5IZ1BleTBRUnhaSV82cFI3dGowU3FSNXNjWTjSAa4BQVVfeXFMTVI4eVVDUEJrUXJzUVhaWjE2SXlDZnZLZVlSYlFid0N5NkVkMnd5OEt5dXhCVS1ETmFFZXdhckIwbnFyTnEwSHJINEQ0RE9sR1YtNnItZUp2VUcwVmMtOHI2M09IV2dQdndncFd2NngtV1FWai1LaUltTFEyN00zNUJuZXhPRVBLSmJBNzEzZFhNeVplelhiUXJKdWpFU3NSTEdlSmdMRnl1eGpQVXlR?oc=5",
+      "source": "Rediff MoneyWiz",
+      "published": "Thu, 26 Nov 2026 06:58:37 GMT",
+      "description": "Gold Futures Rise to Rs 1.23 Lakh on Firm Spot Demand Rediff MoneyWiz",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2428,24 +2320,6 @@
       "description": "Santilli says Argentina's gold reserves are 'perfectly safe' Buenos Aires Times",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "LionGlobal Singapore Physical Gold ETF (GLU.SI) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xN2c3Q2I2UFNkZTdQWVAzcVlmcVVGT3lOaEhGOWVUOXV4WHBGLUtQTkFUUmZmWFBuemRTRTFmS1JmUE9JY0dWdnBoemNabXdNVHM1dw?oc=5",
-      "source": "Yahoo Finance UK",
-      "published": "Thu, 26 Nov 2026 00:14:53 GMT",
-      "description": "LionGlobal Singapore Physical Gold ETF (GLU.SI) stock price, news, quote and history Yahoo Finance UK",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold market extends slide after U.S. inflation data reinforces rate-hike outlook - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3VwaWtEZ1hWR19qN01iRUlBVmEwVmhmdUJxdkNMS0U5SHVSMy1zU1U1OTRGTFpNd0ZjSmI1ZkRibEItdUpGTWVQVE91c2NwLUhqbW5pS2tUMmZVRVluWWtsWGJXX3laTWtmUDNRZUMwcFRXYzhjd1p3eDV1b3FqTGZhX2RKOWdnMEpJb2hGOA?oc=5",
-      "source": "Traders Union",
-      "published": "Wed, 25 Nov 2026 20:39:33 GMT",
-      "description": "Gold market extends slide after U.S. inflation data reinforces rate-hike outlook Traders Union",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "India central bank raises share of domestically held gold reserves, data shows - Reuters",
@@ -2466,24 +2340,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Micro Gold Futures - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85T1NJYUR5LWdrODNLWE0zWmxzbVdyV3NMdWZJLUpCLUVzazFUT0o1M3JvQVd4YWgtTk8zSERyNUFmTDhUZnJoRUgzOGx5N2I1SE1TUXI1UzdYVVZPSU44a255OUcyRFRrUzNuMml3?oc=5",
-      "source": "CME Group",
-      "published": "Wed, 25 Nov 2026 09:06:12 GMT",
-      "description": "Micro Gold Futures CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "1-Ounce Gold Futures - Contract Specs - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QVG1JYmxuMFpwUVBhOUhXdGRZYXRaU0pTR1J5Vk91c0lmRWhpaENKb2xUcGQyMkNXZGFQUUZFZjBZRTA5LVhKdXFJWENzbVpGMU5wcXByTE4yVFlWTlNWdTJtT2syNXh4dEFROWh6VXpKMFl4aVE?oc=5",
-      "source": "CME Group",
-      "published": "Tue, 24 Nov 2026 14:12:56 GMT",
-      "description": "1-Ounce Gold Futures - Contract Specs CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "Gold Futures - CME Group",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
       "source": "CME Group",
@@ -2491,24 +2347,6 @@
       "description": "Gold Futures CME Group",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "World Gold Council brings digital gold trading to life - Mining.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXFmVUxBQ3VJVlRfWWhwdDRkTTFYaFVadjZ2RXZsMUVVaWhKaTBsd0NDYlp5UEI0WmxPOW5zQTRLTGllVEpKR3k5YzVlNW5GU2ZGX0JCZ1M3RTZ3T3pWeDhqYTBwbjY1VnkzOTJQemdMLXZ1aDNYNjZoMmowQkstd3ZDRGQ?oc=5",
-      "source": "Mining.com",
-      "published": "Tue, 24 Nov 2026 13:12:20 GMT",
-      "description": "World Gold Council brings digital gold trading to life Mining.com",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "World Gold Council completes first live trial of digital gold system with JPMorgan, HSBC and StoneX - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xUEVUSjNscUMzQzd5UkFNZHp1NzdXYVBERk9NSG5ZMF9HM3FNVUt5VXJmVTB2dmhiM3lvcTZmTEtSMlhYeDBaU0Z2TUl5R2xLTVRlMUwyaVpUUWVWVG5NSGl4aEU5YXpjUE5j?oc=5",
-      "source": "Crypto Briefing",
-      "published": "Tue, 24 Nov 2026 12:19:46 GMT",
-      "description": "World Gold Council completes first live trial of digital gold system with JPMorgan, HSBC and StoneX Crypto Briefing",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
     },
     {
       "title": "World Gold Council facilitates first live transactions using Pooled Gold Interests - World Gold Council",
@@ -2520,20 +2358,29 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "London Gold Market Gets a New Playbook: JPMorgan, HSBC Complete First Digital Gold Rights Trades - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zMWJTd3VoNzRHOC1OaXpwclZSMUtXLVYwTk1TRG41R2VGSlEwUHVoZUJ5Q21RZW95Wmg5emQyNkpva3l1RllsUGRqODZFb0EwWGZLeGZoZEh4MV9fa3BxVjRQaUU2S0tfNHNkNUpVa1BEd2wzOXc?oc=5",
-      "source": "BigGo Finance",
-      "published": "Tue, 24 Nov 2026 10:05:00 GMT",
-      "description": "London Gold Market Gets a New Playbook: JPMorgan, HSBC Complete First Digital Gold Rights Trades BigGo Finance",
+      "title": "Spot gold gains 3.5% on 23 Nov after hitting 14-month low - Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IejR5NzI3XzRTWDE5Y19XRGtHRFdXNnZGdlpDSHNpVlhUYmZJd050RW52UjN6cEdrWDNQc1pqeldwZTI5dFRiVTlEYTdienNIdFpqdkJhSzQ3SUI4a0RaMWZ5Y0lqXzZaS0gyNkZaODRUaHlKSkE?oc=5",
+      "source": "Nation Thailand",
+      "published": "Tue, 24 Nov 2026 00:36:00 GMT",
+      "description": "Spot gold gains 3.5% on 23 Nov after hitting 14-month low Nation Thailand",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Futures Rebound as Nvidia News Lifts Markets - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1lDUDJKYnppMTFtNDdCYUoyWkVjdTBJYWpOaWY3OHFRUTMxT0VSUTR0UWN4SEFQVVZJUlhqNjU4OFlDeXdHZkh4ZUFFSTNzWXhEcWpRQ0h0eVk3Q1ZmU2I5OURqdnhEc1hlQmRDcGVVLXZ5YW8yTWQ4dWYwRHE4V0dLTGZhd0p2S3A1V0l6MUs4M3RXaFh0TlJDZUdQYkdPRWNoclFEMl9sY2JTQzNZcDJn?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 23 Nov 2026 20:10:00 GMT",
-      "description": "Gold Futures Rebound as Nvidia News Lifts Markets WSJ",
+      "title": "China Gold Reserves Rise for a 24th Month as the Price Falls - CEOWORLD magazine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeHZhNFN4OHVWNjh2V3BDYzNZVnlhRUNwZlptVG5Dc1l1cl9hYU1KQXhYNFd6c08zQndlZlJRUE1GSXM3OUJ1TldVTk54OEN0SmpYRnZYaUVlYnJyakxsOUJYVWRhMFUzZTBIWnUwYXYtRVdsbkRyd3VPVnZnMkZVUjdGS0YyVXpNZWtGTXpCX25kQXM1b2N3NQ?oc=5",
+      "source": "CEOWORLD magazine",
+      "published": "Sun, 22 Nov 2026 06:52:02 GMT",
+      "description": "China Gold Reserves Rise for a 24th Month as the Price Falls CEOWORLD magazine",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 - BullionVault",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0Qwdm5RRlNVeVhxUnY5aHFwQWxTT1A2MzhzanZidl9Ed29NeU1YLVpIYl9oLWhXUGxGRFFZekFucEhZVC1qVzFpM3JWYjNsck5BaEZ5MFBLdmJXSnZjN1J6LWw0S1E2QjQzYk1pbDRXelJhVnNTU3NtSVZadHN3a1Y1cGE1VzQ3RW5hRzRHaTU?oc=5",
+      "source": "BullionVault",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "description": "'Everything Crash' Sees Gold Price Extend Longest Slump Since 1970 BullionVault",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2565,33 +2412,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold futures fall below $3,700 as hawkish Fed lifts dollar. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdTZNdHJqdS1tNVdfYjF0R05qLXNwai1kSDJNcUZmU1F4bW1YMUN3bHJIZ0FDeTZzS0o4MDlWNGgxOXlIVXo0ZGJTLVhybUJTaVVtcGozRDllSnA2LTljLUc1TDVib3BkdzFBTUVhb1lta1FYNW02ZDBpN0w3WFRGNFFpNkhacnlSZzBwalVRVVBPVURtQzFRVktUdVJKVV9jZ0tYZnBIcDJwZ1JIWi00?oc=5",
-      "source": "CME Group",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "description": "Gold futures fall below $3,700 as hawkish Fed lifts dollar. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Spot gold posts worst week in 8 months, futures notch worst week since March 2020 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWhlcGZRdlhUV29DbjZlRm1XeHYyT2NSYmZ1RlVFdFBNN04zVEhSOXowcUxnYU5UaTM2bDQ5SmFQRkJJQlZRZjVaTkhwdnhBT1I3bXFHaGFRUmV6cWo5SG0zQ2I2T3Z1d1BFd0hLRXVUc3BiMW53M0E1aG9ZLVowcjhfQVdvZzk2aXYtYmd4T19zeUZhbXlN?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "description": "Spot gold posts worst week in 8 months, futures notch worst week since March 2020 Yahoo Finance",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "Spot gold at $3,775/oz after U.S. housing starts rise 9.9%, building permits fall 7.4% in October - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXREYm85LTRrQUdrclNDaFJrYms2djZpNkg5ZWplTW1iVWlicDhiX1Y0LTVYQ0c5MmluV3dCSlNuN1Z1Qm84UUhMQVdjMjhPY2FfODI3QkJiN3R3c2RHVmxEUkRQVWJQeVdXTk5tYWMyamhIRjlnWFZJYXlpRHU1VzJwU1RNUndrSjNGT1VtY0MybXFCN3VoaV9lN18wQjB2aVBnMlZKM1hDNmJBQXRZTXhXelRNd2c0bTVR?oc=5",
-      "source": "Kitco",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "Spot gold at $3,775/oz after U.S. housing starts rise 9.9%, building permits fall 7.4% in October Kitco",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
       "title": "China gold market update: Robust demand in October | Post by Ray Jia | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX01TX2R4cG4wLTNVNTBJcWI5UWdhTDdXRi12cVA5N2NoZHJFbkpmZ3d0Smx2WHdMVHozR2NTQUwwYkRLVjVpdVZrZ1NQQ0VlRzNTSm5GX2hCeGhBRlE5eVJCS2xEcTl2dC1GQXZJZlNUbHJxZ09BVkh1bWlUZ05PNndSN2dWLXZUQjNFLUZTRXFtYmktWnpnWl9n?oc=5",
       "source": "World Gold Council",
@@ -2619,15 +2439,6 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Election Results May Put Some Shine on This Gold ETF - ETF Database",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0g1U3g4X2FTeFlzZ1J4aWNEeUt0NmVDQXFlYmZSQkxaNDRVaFpUQlV0WjB4emNLa0hROUZuM1VnZk9mX0cyMGhCNDYxamQyZUxNek1sZTlDY0RNM2VTbjVaUUR3enJMd3dMYmRIVUs3NnZ5bXpTQnhNeGJ1UXYwaVpoRmhRNnRvbFVTVjNpOEE0RlpS?oc=5",
-      "source": "ETF Database",
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "description": "Election Results May Put Some Shine on This Gold ETF ETF Database",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
       "title": "India gold demand stays firm as lower prices draw festive buying - Kitco",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVlMTTd1TU12ZXFIT1ZOQ0VQaS1rZlF3bWd2cXpEMnFfcllRSzNtNVNEWHdzLXduVENXX1V1ZmZqVFQxZHJWaXRob3g1d1BlanRib1NUNC1TaGh1dlQ3bFdhSkV3c0VGaXNUQkFVazBVS3YzcTRFd1B4cDZXYjFtbDNkSEoyQ05xTGhMRmJiM1V0UkFCYWJNcDJmOGlKcjZPS0V3ZDd5clJLeDRWSVBFNTh3?oc=5",
       "source": "Kitco",
@@ -2637,31 +2448,13 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold futures test $4,000 support as rate hike expectations rise. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS2l0QjkyR1dReGUtT2xOMnp5YnJnV1YwYU5LSGdWMkVVWmNOZ1FpeG1WZktUYjhIZUJUQlBxZ3l2TDFNYm5FVnRtVGNMeFBVc0gyR2VNRXRRTmtmeHRqS2V0VFpHcnBTLTFMVnkzRjlsaUxja05PY01rbjlHTVZUb253em84dlpwSWpjQzdTVkE5QjQxOXFWM0ZWTDdSNUtrX3RrX0NqR0dtb1VBdzUxUw?oc=5",
-      "source": "CME Group",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "Gold futures test $4,000 support as rate hike expectations rise. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "India gold ETF, equity fund inflows ease in October - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmwyLUwwUWl2S283cFhlNElveXhTeVhxR0p4TjhQZkxGelZneXUyaVBoRDVZMEJ5OV9hcXhfdXVfVzhrcE52Z29BR3lPSlNHYTNTZVBIVHVoOEFhNzQyVE9iYjlDME9sMEdaVkxrV2h4enVRV2stUlBKNnJPd3lrRlZfZzFlXzVRelpMWWNtb3JtR3NDcW4tSXQ4bTh2cXdQYkxrMjA5V08yOU5MQU9kcHVGS3R0T2wyaE5Kcw?oc=5",
-      "source": "Reuters",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "India gold ETF, equity fund inflows ease in October Reuters",
+      "title": "Central Bank Gold Buying Surges 42% as Prices Dip Below US$4,000 - Streetwise Reports",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORklGZ0xpd2dxTXk1bW5aRnNpOEVmeU5pZ3lYZ0JJUWdTQkwwMWl2eVJtWEdFcGZHcWx6VG9BcnE0QlJuem1pWXhLenNNZURERDFzdWZtY1FqMEw5THo4S1oxZHBrSGxkWmNQeFNheWtjUGdWUm1PakQ4NjBaQWpNM0E0dVVTZE5jRkxaV2V5RVZfN09lZUYxblFrSzB6c2l2bUJzUUhDY1ZaOWR4NnJhS0dfdW94c21PT2N2UXlR?oc=5",
+      "source": "Streetwise Reports",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "description": "Central Bank Gold Buying Surges 42% as Prices Dip Below US$4,000 Streetwise Reports",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Abaxx to Launch CNH-Denominated Singapore Gold Futures on November 16 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkUwRkRMRFJRNGIzdVFubl9lLWtBWHVuVFgtQmYyemw5UXp3U05IdW9FTHQtdDdCTEFrTFFmNjdqbjZvYm5tcW9Bam8wSHNoVm1CRmFlWmpncHd3a0EwRVVxcGR2VkZWZ1JhUFY5R3dNMjhidXNlQjVxSVdmS1ZpMTlUVlh1TldEeF80WEd3bl9Cd3psMnJFOEN0d1lXU2NHelRNWVNuaHNLSXla?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "Abaxx to Launch CNH-Denominated Singapore Gold Futures on November 16 Yahoo Finance",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "More central banks expected to shift gold reserves out of the US - TheBanker.com",
@@ -2691,24 +2484,6 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "Gold futures slide to five-session low following CPI release. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaW8tSTVhQUpSeGV5MUhNeWVsM21qRzlBdXdjVWsta09DTjFIR0RHT1l0cUVGWW94WWVka3haQ0ZEd2ZzN3Ixa2Zxa0stelljX3BGV2NTclpaMnNhLS1FM1pJWi1JajlHN2ZXNFQ4NFVyMWhtUmJDMmM2NndEelIwWVZzUVFSUGJCSThQWXE0SmFmZTZrdUFBS3Z5bzZnQzdtdlhwNEppTmhHekQxc0lOVQ?oc=5",
-      "source": "CME Group",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "description": "Gold futures slide to five-session low following CPI release. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
-    },
-    {
-      "title": "China buys gold for two straight years as central bank demand remains a key pillar of support - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcnMwUHdaakNobncwZG8wWE41M290UThlMmQxQV84UkRuNThLMDdwcU9JWWVKTVUtN0hiWS1nNDNqYUVocXdYZVdjSlpUN0FjamdpRGtFSmNIbk9ITGl3Q0Q4LTJ0WC1BTW03cDBIaTY5MldITlJDVVlsdVZQZkpqelJfSnpSeF9MWGRnOTZXWndsdmFIVjc5bEVNZ28zWThaaXI4VVVuVWxGbmtVOUZfZ24tdmlZX1RUbTA0?oc=5",
-      "source": "Kitco",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "description": "China buys gold for two straight years as central bank demand remains a key pillar of support Kitco",
-      "category": "macro_factors",
-      "classification": "Gold-Related Economic Factors"
-    },
-    {
       "title": "Gold SWOT: Central bank gold buying remains strong in 2026 - Kitco",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRUsxVTBXQzNxLTE5V05PMGpBdTU0VmhHQjhXUTdUWjlBcDlwQUxrTWJFVVZNN0F4NTNWOVlvWVJZZXcyeUxFb2xmYml6eHRfaTlGb0dJcFYySUR4QmxRTGM2Y2xFU1lRaENONHNPejUycHVYUEF3YU11LW4taU1QNkwzR3lNNHZjZVM1Y0gxdHdSZl9LeUo2eEJpdw?oc=5",
       "source": "Kitco",
@@ -2727,11 +2502,11 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "India Gold Demand Gets Festive Boost After Price Pullback - Bloomberg",
+      "title": "India Gold Demand Gets Festive Boost After Price Pullback - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFBoUTVNMERxc1FZRjZJYUZJVkl6UFYtLUtLNzRPZG1TcHZuemppWmxCZ2VjV2dBMEdKZ1ZqbVg1YnV2R2pzZWJ1MjJKeWZvbVZZSXB4dXBxTUpBZlNZTG53MHVCeEcxa2dfWGZ4UVowS1hCaVpodXJxSXVaMXplVHA5Z19PYXJrYmJINXkzcnRmcFozajQwak5BSzJqWDhCWTdpZDgzaVJxdUJp?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "description": "India Gold Demand Gets Festive Boost After Price Pullback Bloomberg",
+      "description": "India Gold Demand Gets Festive Boost After Price Pullback Bloomberg.com",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
     },
@@ -2826,15 +2601,6 @@
       "classification": "Gold Supply and Demand"
     },
     {
-      "title": "4 Best Gold ETFs to Hedge Against Stock Volatility - NerdWallet",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aLXhZNWpHNFNaZUVwT1FMTkpQYVdEMVNlTXdFSTRXa2pLWWJkM0VCdWE4QXBEN25FU3RrU05fVmdxQmdpZzNrQWotckl4MGpyRHFseTZaQlFDZGVESDlYZ0JwMnJqSnhw?oc=5",
-      "source": "NerdWallet",
-      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "description": "4 Best Gold ETFs to Hedge Against Stock Volatility NerdWallet",
-      "category": "supply_demand",
-      "classification": "Gold Supply and Demand"
-    },
-    {
       "title": "Holding power: How reserves, technology and investors are reshaping the gold market registration page - OMFIF",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTkdfMkxuelNmVWpJcTRweXVVM212dV9LTGxMUmMxdUtmd3VHLTV0ZmFFUm5RdlZkVlBoR2FBeFNaS1hDdzhLb3VKMnVETmUybjBPZ0JJY2xDaFQ2eUpmSkk0OGJhYkZlaWRhQWxiWkJxZlluM0k1VEhwN2djcnJTeTBfS2ExeDMydGcyZXVCdVN3aGtmbFhXa3BUdnFieEdrUi1XX2RFRFlXeWtLTEFLb29MLVNpQjZfTTlxeU9Wcw?oc=5",
       "source": "OMFIF",
@@ -2844,22 +2610,22 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold futures rebound above $4,000 as Middle East tensions ease. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVZWT254U3ZraGxqeU00Z19fbHlPd2dXc2dERFJRUlhpcmt2UWpPc0R0SzFpd3ZvOUdHRmxJOXVxc3hBd045bFVOVW1NNVlsMGZyY3hkSTF3Q0hMa1Z5NWlSSlNmenNtMlRrM3k0dEJwNHp2M3BYbDZhcjhtNW1xd21MWkVnY0N5cFNGcDZJUUdUMmQ4a1FkVG1RMlc2S2lBSmQ4NWFIcFdlUHFjQkVB?oc=5",
-      "source": "CME Group",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "description": "Gold futures rebound above $4,000 as Middle East tensions ease. CME Group",
+      "title": "India gold market update: Seasonal demand shows early strength | Post by Kavita Chacko | Insights - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWEzUjIwdDM4SThRaE93WDdjSWdGbjVyZXVEdnIzYXNyMG9WYjJPdHZVelVzelVYQXVyaTg1NHRfRVZaMks1QkVxNWR2eGI5Wm8zTHc5OTZBZkFPV0FFaHhxYkhYRTBfWmFlVDNjX2J4eTJwczhUSi1ZSHZ2aXp5bDNvZ19VVWpwYzFqbS0wOUozWmhIU24zRFZTdnNFY19HdFhCUDl0ZmNyUWNKREE?oc=5",
+      "source": "World Gold Council",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "description": "India gold market update: Seasonal demand shows early strength | Post by Kavita Chacko | Insights World Gold Council",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold Futures Pick Up As Oil Prices Pull Back - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEUzczY1OVI5N1h6YUVnSVdzUE54dnFaeUNDcEhEWEx5Z0RzS0ZKRUEtVDhldjItNjRTUVQ2UjVqZVdfeXJtMUhVUmMyTWY1M3ljcjBSOGdhVmo5SEZ2VGV2RFBHSnhwOVdXWDYxMVBjWE9NdFFNZTlkNHFPelluaGxib0lRQzJfS2RsMnJoWV9RY25w?oc=5",
-      "source": "WSJ",
-      "published": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "description": "Gold Futures Pick Up As Oil Prices Pull Back WSJ",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
+      "title": "Central Bank Gold Buying: Why 39 Tonnes Matters - GoldSilver",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHh1Vm1rbFRVa1NFX2xqZVQ1TEs5dDVxRlVPaWFJSmR2aF9pWm1oVmZUcENCem1RQ3ZIQ05INmQ2aXp6RHJXQlZwTDFSUkVpb21aU2ZnendvU1E3LXROOEhwRW5oaTNSc045bktwMTlqTk85WDZtTXlrdGdxTFYtZlBvVGNPQ3NNSmZwRGZuZEYzcmZ2aVNPR1hBM09abk5UNXpkdG53?oc=5",
+      "source": "GoldSilver",
+      "published": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "description": "Central Bank Gold Buying: Why 39 Tonnes Matters GoldSilver",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
     },
     {
       "title": "China gold market update: Q3 ends with strong official gold buying | Post by Ray Jia | Insights - World Gold Council",
@@ -2871,11 +2637,11 @@
       "classification": "Direct Gold Market News"
     },
     {
-      "title": "Gold futures drop for second day despite record ETF inflows. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNHRNb3ZkVWhmWFA0NURMT2YtUHR5bEJPd1hwOGRmQnk1aVFZc083dXVlR2g3WXc2TzNGVE1UWXhXTXlfWC1fLXNRNVQwU05tQVMwempSTE1DQ1FWQ2R0OWJRXzNxbGJCWFN5OC1lbkI1a01YbGlDQm4yMjN4OFRCRTdrUzBoeWxmeW54d3hSejBfZjd0NlZJa3Q2SzB6MFdzYmgyVTlLRmhaSGRORy1vMA?oc=5",
+      "title": "Gold futures pull back from two-week highs amid a stronger U.S. dollar. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXV5bnNDRmpkS2htYTZHSkpaa1EzdFUwTzI1SnpWbVpqZk81ZXNWeDFaZ2xRVGdrNTJEeC1DeVhrWDh3bVlhemVOY2pqU1hBcXFjOU5JX2VaRmowN1NfVEhoVTczQ040SjY2cWVWZXF2Z2NiUDgyODhqZEw5VU9sbXFUUFBkbEhHMFZyYkthb2daQWtIakNfWndGXy1FNlhUNkpwMl9aUnNWYWZYVk9lZQ?oc=5",
       "source": "CME Group",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "description": "Gold futures drop for second day despite record ETF inflows. CME Group",
+      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "description": "Gold futures pull back from two-week highs amid a stronger U.S. dollar. CME Group",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2896,15 +2662,6 @@
       "description": "Central Bank Gold Statistics: Central banks continue summer spree in August | Post by Marissa Salim | Insights World Gold Council",
       "category": "supply_demand",
       "classification": "Gold Supply and Demand"
-    },
-    {
-      "title": "Gold futures reverse early gains as high Treasury yields pressure market. - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLU9xcnNXWGpycEdhU0ZkT0NNOGJxbnJGMVJZRERHSDB0Z0JsMC1HdVdhWkdZcEE1ZEdzeGxxRGhINVIwb0xWMTV5NnFrLUlQV3dpaG9uTGtxYTF2R1lGbGpzVks2d1k4Y0w1NDhmWjdNLWwtMU1EVlFIN1Y2eG55dU9hS0FNc2xNVDZfUVB2aEhWcHdhYXFhaTZKSUVLZGZMRFRKdnlzYU5XcG9LNk9ZYWxR?oc=5",
-      "source": "CME Group",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "description": "Gold futures reverse early gains as high Treasury yields pressure market. CME Group",
-      "category": "direct_gold",
-      "classification": "Direct Gold Market News"
     },
     {
       "title": "You asked, we answered: Why are central banks moving their gold reserves | Post by Krishan Gopaul | Insights - World Gold Council",
@@ -2934,6 +2691,15 @@
       "classification": "Direct Gold Market News"
     },
     {
+      "title": "Gold futures fall as U.S. dollar strength weighs on prices. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN01VXzVGSDFVLWlCRkdsMzZLQ1dXbUpqMlZPc1RUbENRczlJQ3NwWDF4NjJwaHNWdlVhamN0Zk9XRGFic3pldXRnQ09OZEZDV1hPWmlrS09hS2lHZkV6bWVFeGNzeThuQkwtR2VJVkVqVllpSWQ4RFdXNXQ2WDBURHFMMkIwSGpFMWdWTlJqRWtKUXh2WlFqWFhyejdpdUFKTUJ2V29QaEI3elAyUmtN?oc=5",
+      "source": "CME Group",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "description": "Gold futures fall as U.S. dollar strength weighs on prices. CME Group",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "Central Bank Gold Statistics: Central banks make positive headlines on gold | Post by Marissa Salim | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGtfOTVtaHJlbUFvZlRKNGJfdkpiN2VaYWd6Yzk4akxnZVg2c0tMdlRDVlR6bkFoMVlaMjNSbzZ3X3h6ZG9JSXMzTkVqdFJ1UTJiTXlfNWF2SXZLZ09ZX1dVN3pvNUdrLXV4U1lnaTRUekFZTkx2SHlybDc3dXpoQ3hlUmRUM1lveVl0STE1bGE5c2lka1ZpaXItOC1ybFhzWGdQXzR5WEF2THBZVjBtOUxjUnhfM2d5a204?oc=5",
       "source": "World Gold Council",
@@ -2952,11 +2718,47 @@
       "classification": "Direct Gold Market News"
     },
     {
+      "title": "Gold futures hit May highs as fiscal concerns offset yields. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc1E5YmRFYmwtbFdRVVFLN1RseVZGWUZpXzlwenNSNEI5LTY4c2d4c0VvUkh5aGY4cktNbklCSUpWTl94Vm1XY0JpTGhfdFhiR2F0OXpWbTFwMTd0cHFSMm12RzNQSk9jUnBkdVd5bUpqVFNpM2xUc2I4WDdmRGczOHhtVzdJMHdsM2ZkMjE2dWRZX3JodktjbWFqOVYtX1RwNjZ3QWRYZjNOUjZFWnhySQ?oc=5",
+      "source": "CME Group",
+      "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "description": "Gold futures hit May highs as fiscal concerns offset yields. CME Group",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Gold futures rebounded after testing 200-day moving average. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGxfU0d4cjBRdjlJY19kS1llWW1LQ2Vnc1U3S3dvbTRtcUJ5cjRYWC1ndFFmdzJjdklEMllmdHdGeWhvU2N0V3dCR01YWkNSMjl6MTRDbG9wUkZKSFZZTVJOQU02YXM2Y09sQnhQTFBtUmtLSHFFT2dGQU9TV1BIX0FzdVd5QnVrQ0JsLXBuLUI2RFplVzBIOFBZMHFwQVFxa0ZCai1GWWNRdllnS0dEXw?oc=5",
+      "source": "CME Group",
+      "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "description": "Gold futures rebounded after testing 200-day moving average. CME Group",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
       "title": "China gold market update: Strong official sector buying in July | Post by Ray Jia | Insights - World Gold Council",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0diX0NXMU9LM2thenJRM2g2VTN6OF91b2FieHhmWTVpaUZoaWplalc3RmtfR2tjeExNWmVwdGlrNGJ6VDFhYVBLS2NmRGJwSVVLajIxQlRoTG5qSUphMm45UDZ2d0FGSHdfdUVQNEZWNGtSX2NFWXJnUm5uN3dVZjhscWlNRGJrM3dQd1ZXT1VSQTBfQU9YMDA2OWJCUlhFQmtESUFjOG93SFE?oc=5",
       "source": "World Gold Council",
       "published": "Fri, 14 Aug 2026 07:00:00 GMT",
       "description": "China gold market update: Strong official sector buying in July | Post by Ray Jia | Insights World Gold Council",
+      "category": "direct_gold",
+      "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Europe's golden heatwave - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RT0ZOOUZqUEFwQi11QVZGVU9qMHJrWWp2dDJsSDhUMUFiR1dKRDBIRjBWRkY1eVpiRmtXbzBSLU9qbDJLbzZHdDIwSnBVb2lRTlp3QVFzT1dNLXhIOFZ1NkJsX21jSWRUWW1SYUVjWEttVHpfcjVmeVRoVjItNjA?oc=5",
+      "source": "World Gold Council",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "description": "Europe's golden heatwave World Gold Council",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "Gold futures edged higher as prices held tight range. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmQ4dFU5MTlJRHRqeGJFZzFLdU9YaEFkMGVwVFdOMld0LXFVbDJQUEhjRmNTdUxsOGN4VFk4Ni1Zd0J5UEpYUk5fNzFpanExaGNfYzJlRFhneHA1SGVwejlUUnVoUTJhQXViTC1LVkJaVHZ2NlNOTEpTemZOTTU0ZHhDbi1iVnR5aTBlVFNlV25fZGlLNkFnOTUyT0JucXhNa2RKbVNHQmhQVms?oc=5",
+      "source": "CME Group",
+      "published": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "description": "Gold futures edged higher as prices held tight range. CME Group",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
     },
@@ -2986,6 +2788,24 @@
       "description": "China gold market update: June concludes a divided H1 | Post by Ray Jia | Insights World Gold Council",
       "category": "direct_gold",
       "classification": "Direct Gold Market News"
+    },
+    {
+      "title": "Dollar liquidity, gold reserves, and US monetary spillovers in a fragmenting world - CEPR",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXZZUVVCSkJJdkx0Znk3dFplamRXSUpBdi15NGxYTjlVb2JOTGtCaXlzWHo4a3poMkF3di1Jd3FEeHZTNGFPOFA3dURWVG15NGxrVWRpV1RwelJzZlp2S2M1cFRiTUplQnR3MTVmZWRRVE1fdFhmeG95cUlpVjIxTFVDaHRna1ZpU0F5eWNzX2tlcVV0VEJJZHowcktXUHJVTTZHdEZhb1hIdw?oc=5",
+      "source": "CEPR",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "description": "Dollar liquidity, gold reserves, and US monetary spillovers in a fragmenting world CEPR",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
+    },
+    {
+      "title": "H1 flows remain positive - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yODBsMk1xaVlDcEo2YTlGM1FPc1RxY2h2WWl0dGxxTC01M1U0OUp0dVhLdlVVTDBNNGFRMC15VVItNHIxampaMG1GV3pCbkwzVEFrUEpKRDRHeXJ4U2VTQWlqR1dxSGM4cWpTOUV3SDBraEtydjVZVFNHYWI1Q2c?oc=5",
+      "source": "World Gold Council",
+      "published": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "description": "H1 flows remain positive World Gold Council",
+      "category": "supply_demand",
+      "classification": "Gold Supply and Demand"
     },
     {
       "title": "Central bank gold statistics: Central banks remain committed to gold | Post by Marissa Salim | Insights - World Gold Council",
@@ -3059,28 +2879,28 @@
     }
   ],
   "gold_categories": {
-    "direct_gold": 85,
-    "supply_demand": 48,
-    "macro_factors": 2
+    "direct_gold": 75,
+    "supply_demand": 50,
+    "macro_factors": 0
   },
   "report": {
     "summary": "Descriptive research based on public economic and gold news. Classification uses keywords and is not a verified AI judgment. It does not establish causation or predict prices.",
     "observations": [
       {
         "title": "General News",
-        "text": "Collected 210 general news articles."
+        "text": "Collected 200 general news articles."
       },
       {
         "title": "Direct Gold News",
-        "text": "85"
+        "text": "75"
       },
       {
         "title": "Gold Supply and Demand",
-        "text": "48"
+        "text": "50"
       },
       {
         "title": "Gold Economic Factors",
-        "text": "2"
+        "text": "0"
       },
       {
         "title": "World GDP Growth",
